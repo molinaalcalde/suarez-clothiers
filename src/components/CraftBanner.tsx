@@ -13,6 +13,7 @@ export default function CraftBanner() {
         fill
         className="object-cover object-center"
         sizes="100vw"
+        unoptimized
       />
       <div className="absolute inset-0 bg-black/55" />
       <div className="relative z-10 max-w-2xl mx-auto px-4 flex flex-col items-center gap-4 py-20">

@@ -117,6 +117,7 @@ export default function Footer() {
             width={40}
             height={40}
             className="h-10 w-auto object-contain invert contrast-150 brightness-125 mix-blend-screen"
+            unoptimized
           />
         </div>
       </div>

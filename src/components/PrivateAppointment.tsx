@@ -12,6 +12,7 @@ export default function PrivateAppointment() {
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 50vw"
+            unoptimized
           />
         </div>
         <div className="px-8 py-20 md:px-12 flex flex-col justify-center gap-6">

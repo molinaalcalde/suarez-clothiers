@@ -45,6 +45,7 @@ export default function Header() {
             height={48}
             className="h-12 w-auto object-contain invert contrast-150 brightness-125 mix-blend-screen"
             priority
+            unoptimized
           />
         </a>
 

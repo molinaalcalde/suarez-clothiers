@@ -25,6 +25,7 @@ export default function Hero() {
           className={`object-cover object-center transition-opacity duration-700 ${i === activeIdx ? "opacity-100" : "opacity-0"}`}
           priority={i === 0}
           sizes="100vw"
+          unoptimized
         />
       ))}
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/45 to-black/80" />
