@@ -1,3 +1,4 @@
+import { LangProvider } from "@/lib/LangContext";
 import Hero from "@/components/Hero";
 import Wardrobe from "@/components/Wardrobe";
 import CraftBanner from "@/components/CraftBanner";
@@ -10,7 +11,7 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <>
+    <LangProvider>
       <Hero />
       <main>
         <Wardrobe />
@@ -22,6 +23,6 @@ export default function Home() {
         <FAQ />
       </main>
       <Footer />
-    </>
+    </LangProvider>
   );
 }
