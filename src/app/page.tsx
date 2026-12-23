@@ -2,6 +2,7 @@ import { LangProvider } from "@/lib/LangContext";
 import Hero from "@/components/Hero";
 import Wardrobe from "@/components/Wardrobe";
 import CraftBanner from "@/components/CraftBanner";
+import About from "@/components/About";
 import PrivateAppointment from "@/components/PrivateAppointment";
 import Locations from "@/components/Locations";
 import CommissionForm from "@/components/CommissionForm";
@@ -17,9 +18,10 @@ export default function Home() {
         <Wardrobe />
         <CraftBanner />
         <PrivateAppointment />
+        <About />
         <Locations />
-        <CommissionForm />
         <Testimonials />
+        <CommissionForm />
         <FAQ />
       </main>
       <Footer />

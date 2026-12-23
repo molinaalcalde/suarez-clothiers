@@ -13,10 +13,11 @@ type LangContextType = {
 const translations: Record<Locale, Record<string, string>> = {
   en: {
     // Nav
-    "nav.arenas": "Arenas",
-    "nav.bespoke": "Craft",
+    "nav.collections": "Collections",
+    "nav.craft": "The Craft",
+    "nav.about": "About",
     "nav.locations": "Locations",
-    "nav.journal": "Patrons",
+    "nav.patrons": "Patrons",
     "nav.faq": "FAQ",
     "nav.appointment": "Book a Fitting",
     "nav.menu": "Menu",
@@ -76,6 +77,20 @@ const translations: Record<Locale, Record<string, string>> = {
     "appointment.step3.label": "03 \u00B7 Week Seven",
     "appointment.step3.text": "Delivery & Pattern Archive",
     "appointment.cta": "Schedule Your Fitting",
+
+    // About
+    "about.eyebrow": "The Man Behind the Pattern",
+    "about.title": "One Cutter. One Standard. No Delegation.",
+    "about.imgAlt": "Master tailor Felix Suarez at the cutting table",
+    "about.p1": "Felix Suarez cuts every pattern himself. No delegation, no production line, no junior hands on your cloth. Each commission passes through one set of eyes and one pair of shears \u2014 from first measurement to final pressing.",
+    "about.p2": "Trained in the Savile Row tradition of full-canvas construction, Suarez built his practice around a simple conviction: a gentleman deserves to be dressed by the person who reads his posture, not someone who reads a spec sheet. That conviction travels with him \u2014 from Manhattan offices to Palm Beach clubs to Chicago hotel suites.",
+    "about.stat.0.number": "28",
+    "about.stat.0.label": "Posture Measurements",
+    "about.stat.1.number": "35+",
+    "about.stat.1.label": "Hours of Handwork",
+    "about.stat.2.number": "1",
+    "about.stat.2.label": "Cutter Per Commission",
+    "about.cta": "Begin Your Commission",
 
     // Locations
     "locations.eyebrow": "Where We Meet You",
@@ -223,10 +238,11 @@ const translations: Record<Locale, Record<string, string>> = {
   },
   es: {
     // Nav
-    "nav.arenas": "Escenarios",
-    "nav.bespoke": "Oficio",
+    "nav.collections": "Colecciones",
+    "nav.craft": "El Oficio",
+    "nav.about": "Qui\u00E9nes Somos",
     "nav.locations": "Ciudades",
-    "nav.journal": "Clientes",
+    "nav.patrons": "Clientes",
     "nav.faq": "Preguntas",
     "nav.appointment": "Agendar Cita",
     "nav.menu": "Men\u00FA",
@@ -286,6 +302,20 @@ const translations: Record<Locale, Record<string, string>> = {
     "appointment.step3.label": "03 \u00B7 Semana Siete",
     "appointment.step3.text": "Entrega y Archivo de Patr\u00F3n",
     "appointment.cta": "Agendar Su Prueba",
+
+    // About
+    "about.eyebrow": "El Hombre Detr\u00E1s del Patr\u00F3n",
+    "about.title": "Un Solo Cortador. Un Solo Est\u00E1ndar. Sin Delegaci\u00F3n.",
+    "about.imgAlt": "Maestro sastre Felix Suarez en la mesa de corte",
+    "about.p1": "Felix Suarez corta cada patr\u00F3n personalmente. Sin delegaci\u00F3n, sin l\u00EDnea de producci\u00F3n, sin manos junior sobre su tela. Cada comisi\u00F3n pasa por un solo par de ojos y un solo par de tijeras \u2014 desde la primera medici\u00F3n hasta el planchado final.",
+    "about.p2": "Formado en la tradici\u00F3n de construcci\u00F3n full-canvas de Savile Row, Suarez construy\u00F3 su pr\u00E1ctica sobre una convicci\u00F3n simple: un caballero merece ser vestido por quien lee su postura, no por quien lee una hoja de especificaciones. Esa convicci\u00F3n viaja con \u00E9l \u2014 de oficinas en Manhattan a clubes en Palm Beach y suites de hotel en Chicago.",
+    "about.stat.0.number": "28",
+    "about.stat.0.label": "Medidas Posturales",
+    "about.stat.1.number": "35+",
+    "about.stat.1.label": "Horas de Trabajo Manual",
+    "about.stat.2.number": "1",
+    "about.stat.2.label": "Cortador por Comisi\u00F3n",
+    "about.cta": "Iniciar Su Comisi\u00F3n",
 
     // Locations
     "locations.eyebrow": "D\u00F3nde Lo Encontramos",
