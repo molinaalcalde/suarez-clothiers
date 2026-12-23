@@ -44,8 +44,8 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Wardrobe
     "wardrobe.eyebrow": "Four Arenas. One Standard.",
-    "wardrobe.title": "A Wardrobe for the Life You Lead",
-    "wardrobe.tagline": "By Commission Only",
+    "wardrobe.title": "The Wardrobe of Occasion",
+    "wardrobe.tagline": "Commissioned. Never Manufactured.",
     "wardrobe.0.fabric": "Super 150s Flannel",
     "wardrobe.0.title": "Cigar Lounge",
     "wardrobe.0.cta": "Commission This",
@@ -60,15 +60,15 @@ const translations: Record<Locale, Record<string, string>> = {
     "wardrobe.3.cta": "Commission This",
 
     // Craft Banner
-    "craft.eyebrow": "What Sets Us Apart",
-    "craft.title": "35 Hours of Handwork. Zero Shortcuts.",
-    "craft.description": "Every Suarez garment begins with 28 posture measurements, a floating horsehair canvas shaped to your body, and a paper pattern that belongs to you alone \u2014 archived for life.",
-    "craft.cta": "Start the Process",
+    "craft.eyebrow": "The Bespoke Standard",
+    "craft.title": "35 Hours. 28 Measurements. One Pattern. Yours.",
+    "craft.description": "Suarez reads your shoulder pitch, your natural stance, the way you hold a glass or address a ball. Twenty-eight posture measurements become a floating horsehair canvas pattern \u2014 cut by hand, archived under your name, refined with every commission.",
+    "craft.cta": "Begin Your Commission",
 
     // Private Appointment
     "appointment.eyebrow": "The Suarez Experience",
-    "appointment.title": "We Come to You",
-    "appointment.description": "No showroom. No retail floor. Suarez brings curated cloth books from Loro Piana, Dormeuil, and Holland & Sherry directly to your office, club, or residence. This is tailoring as it was meant to be \u2014 private, unhurried, and built around your schedule.",
+    "appointment.title": "Your Fitting. Your Schedule. Your World.",
+    "appointment.description": "No showroom. No retail floor. Suarez brings curated cloth books from Loro Piana, Dormeuil, and Holland & Sherry directly to your office, club, or residence. One-on-one, unhurried, and built entirely around you.",
     "appointment.step1.label": "01 \u00B7 Week One",
     "appointment.step1.text": "28 Posture Measurements",
     "appointment.step2.label": "02 \u00B7 Week Four",
@@ -91,7 +91,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Commission Form
     "commission.eyebrow": "Your Commission",
-    "commission.title": "Let\u2019s Build Something Exceptional",
+    "commission.title": "Compose Your Commission",
     "commission.tab1": "Garment",
     "commission.tab1.sub": "What are we making?",
     "commission.tab2": "Cloth",
@@ -100,11 +100,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.tab3.sub": "Where and when?",
     "commission.tab4": "You",
     "commission.tab4.sub": "How do we reach you?",
-    "commission.step1.title": "What would you like us to build for you?",
+    "commission.step1.title": "Which occasion are we dressing you for?",
     "commission.step2.title": "Which cloth house speaks to you?",
     "commission.step3.title": "Where should we meet, and for what occasion?",
     "commission.step3.circuit": "Preferred Fitting City",
-    "commission.step4.title": "Tell us where to send your private invitation",
+    "commission.step4.title": "Where should we send your fitting invitation?",
     "commission.garment.0.label": "Full Canvas",
     "commission.garment.0.title": "The Bespoke Suit",
     "commission.garment.0.desc": "The foundation of a serious wardrobe. Single or double-breasted, built from the canvas out.",
@@ -149,7 +149,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.form.phone.placeholder": "+1 (212) 555-0148",
     "commission.form.notes": "Anything we should know?",
     "commission.form.notes.placeholder": "Upcoming event, preferred dates, style references\u2026",
-    "commission.form.submit": "Request My Fitting",
+    "commission.form.submit": "Request Private Fitting",
     "commission.form.sending": "Sending\u2026",
     "commission.ticket": "Your Commission",
     "commission.ticket.code": "FS-2027",
@@ -160,12 +160,12 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.ticket.pending": "\u2014",
     "commission.ticket.craft": "What to Expect",
     "commission.ticket.craftDesc": "35+ hours of handwork \u00B7 2 private fittings \u00B7 7-week delivery",
-    "commission.confirmed.label": "Commission Received",
-    "commission.confirmed.title": "Suarez will reach out within 24 hours to confirm your fitting.",
-    "commission.confirmed.desc": "We\u2019re already curating a cloth selection based on your preferences. This is the beginning of something built to last.",
+    "commission.confirmed.label": "Cutting Ticket Registered",
+    "commission.confirmed.title": "Your personal pattern number has been reserved.",
+    "commission.confirmed.desc": "Suarez will confirm your private fitting within 24 hours. A curated cloth portfolio matching your selections is already being prepared.",
 
     // Testimonials
-    "testimonials.eyebrow": "In Their Own Words",
+    "testimonials.eyebrow": "From Our Cutting Book",
     "testimonials.0.name": "Richard S.",
     "testimonials.0.role": "Managing Partner \u00B7 Manhattan",
     "testimonials.0.quote": "\u201CWhether I\u2019m in the cedar room with a Montecristo or walking into a boardroom, Suarez\u2019s double-breasted cut sits perfectly. No pulling, no adjusting. Just confidence.\u201D",
@@ -194,7 +194,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "faq.3.q": "How long does a commission take?",
     "faq.3.a": "Seven weeks from first measurement to delivery. That includes two in-person fittings: a basted canvas fitting at week four to refine the structure, and a final fitting before delivery.",
     "faq.4.q": "What should I expect to invest?",
-    "faq.4.a": "Our commissions begin at a level consistent with Savile Row-grade construction using the world\u2019s finest cloth. We discuss pricing transparently during your first consultation \u2014 no surprises, no pressure.",
+    "faq.4.a": "Each commission represents 35+ hours of handwork, two in-person fittings, cloth from the world\u2019s most distinguished mills, and a personal pattern archived under your name. Investment is discussed transparently during your private consultation \u2014 no surprises, no pressure.",
 
     // Footer
     "footer.discover": "Stay in the Loop",
@@ -254,8 +254,8 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Wardrobe
     "wardrobe.eyebrow": "Cuatro Escenarios. Un Solo Est\u00E1ndar.",
-    "wardrobe.title": "Un Guardarropa para la Vida Que Usted Lleva",
-    "wardrobe.tagline": "Solo por Comisi\u00F3n",
+    "wardrobe.title": "El Guardarropa de la Ocasi\u00F3n",
+    "wardrobe.tagline": "Comisionado. Nunca Fabricado.",
     "wardrobe.0.fabric": "Franela Super 150s",
     "wardrobe.0.title": "Sal\u00F3n de Puros",
     "wardrobe.0.cta": "Comisionar",
@@ -270,15 +270,15 @@ const translations: Record<Locale, Record<string, string>> = {
     "wardrobe.3.cta": "Comisionar",
 
     // Craft Banner
-    "craft.eyebrow": "Lo Que Nos Distingue",
-    "craft.title": "35 Horas de Trabajo Manual. Cero Atajos.",
-    "craft.description": "Cada prenda Suarez comienza con 28 mediciones posturales, una entretela flotante de crin de caballo moldeada a su cuerpo, y un patr\u00F3n en papel que le pertenece solo a usted \u2014 archivado de por vida.",
-    "craft.cta": "Iniciar el Proceso",
+    "craft.eyebrow": "El Est\u00E1ndar Bespoke",
+    "craft.title": "35 Horas. 28 Medidas. Un Patr\u00F3n. Suyo.",
+    "craft.description": "Suarez lee la inclinaci\u00F3n de sus hombros, su postura natural, la forma en que sostiene una copa o se dirige a la bola. Veintiocho mediciones posturales se convierten en un patr\u00F3n de entretela flotante de crin \u2014 cortado a mano, archivado bajo su nombre, perfeccionado con cada comisi\u00F3n.",
+    "craft.cta": "Iniciar Su Comisi\u00F3n",
 
     // Private Appointment
     "appointment.eyebrow": "La Experiencia Suarez",
-    "appointment.title": "Vamos Hacia Usted",
-    "appointment.description": "Sin showroom. Sin piso de venta. Suarez lleva libros de telas curados de Loro Piana, Dormeuil y Holland & Sherry directamente a su oficina, club o residencia. Esto es sastrer\u00EDa como debe ser \u2014 privada, sin prisa, y construida alrededor de su agenda.",
+    "appointment.title": "Su Prueba. Su Horario. Su Mundo.",
+    "appointment.description": "Sin showroom. Sin piso de venta. Suarez lleva libros de telas curados de Loro Piana, Dormeuil y Holland & Sherry directamente a su oficina, club o residencia. Uno a uno, sin prisa, y construido enteramente alrededor de usted.",
     "appointment.step1.label": "01 \u00B7 Semana Uno",
     "appointment.step1.text": "28 Medidas Posturales",
     "appointment.step2.label": "02 \u00B7 Semana Cuatro",
@@ -301,7 +301,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Commission Form
     "commission.eyebrow": "Su Comisi\u00F3n",
-    "commission.title": "Construyamos Algo Excepcional",
+    "commission.title": "Componga Su Comisi\u00F3n",
     "commission.tab1": "Prenda",
     "commission.tab1.sub": "\u00BFQu\u00E9 creamos?",
     "commission.tab2": "Tela",
@@ -310,11 +310,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.tab3.sub": "\u00BFD\u00F3nde y cu\u00E1ndo?",
     "commission.tab4": "Usted",
     "commission.tab4.sub": "\u00BFC\u00F3mo lo contactamos?",
-    "commission.step1.title": "\u00BFQu\u00E9 le gustar\u00EDa que cre\u00E1ramos para usted?",
+    "commission.step1.title": "\u00BFPara qu\u00E9 ocasi\u00F3n lo estamos vistiendo?",
     "commission.step2.title": "\u00BFQu\u00E9 casa de telas le habla?",
     "commission.step3.title": "\u00BFD\u00F3nde nos reunimos y para qu\u00E9 ocasi\u00F3n?",
     "commission.step3.circuit": "Ciudad de Prueba Preferida",
-    "commission.step4.title": "D\u00EDganos d\u00F3nde enviar su invitaci\u00F3n privada",
+    "commission.step4.title": "\u00BFD\u00F3nde enviamos su invitaci\u00F3n de prueba?",
     "commission.garment.0.label": "Full Canvas",
     "commission.garment.0.title": "El Traje a Medida",
     "commission.garment.0.desc": "El cimiento de un guardarropa serio. Una o doble botonadura, construido desde la entretela.",
@@ -359,7 +359,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.form.phone.placeholder": "+1 (212) 555-0148",
     "commission.form.notes": "\u00BFAlgo que debamos saber?",
     "commission.form.notes.placeholder": "Evento pr\u00F3ximo, fechas preferidas, referencias de estilo\u2026",
-    "commission.form.submit": "Solicitar Mi Prueba",
+    "commission.form.submit": "Solicitar Prueba Privada",
     "commission.form.sending": "Enviando\u2026",
     "commission.ticket": "Su Comisi\u00F3n",
     "commission.ticket.code": "FS-2027",
@@ -370,12 +370,12 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.ticket.pending": "\u2014",
     "commission.ticket.craft": "Qu\u00E9 Esperar",
     "commission.ticket.craftDesc": "35+ horas de trabajo manual \u00B7 2 pruebas privadas \u00B7 7 semanas de entrega",
-    "commission.confirmed.label": "Comisi\u00F3n Recibida",
-    "commission.confirmed.title": "Suarez se comunicar\u00E1 en 24 horas para confirmar su prueba.",
-    "commission.confirmed.desc": "Ya estamos curando una selecci\u00F3n de telas basada en sus preferencias. Este es el comienzo de algo construido para durar.",
+    "commission.confirmed.label": "Ticket de Corte Registrado",
+    "commission.confirmed.title": "Su n\u00FAmero de patr\u00F3n personal ha sido reservado.",
+    "commission.confirmed.desc": "Suarez confirmar\u00E1 su prueba privada en 24 horas. Un portafolio de telas curado seg\u00FAn sus selecciones ya est\u00E1 siendo preparado.",
 
     // Testimonials
-    "testimonials.eyebrow": "En Sus Propias Palabras",
+    "testimonials.eyebrow": "De Nuestro Libro de Corte",
     "testimonials.0.name": "Richard S.",
     "testimonials.0.role": "Socio Director \u00B7 Manhattan",
     "testimonials.0.quote": "\u201CYa sea en la sala de cedro con un Montecristo o entrando a una junta directiva, el corte de doble botonadura de Suarez queda perfecto. Sin tirones, sin ajustes. Solo confianza.\u201D",
@@ -404,7 +404,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "faq.3.q": "\u00BFCu\u00E1nto tarda una comisi\u00F3n?",
     "faq.3.a": "Siete semanas desde la primera medici\u00F3n hasta la entrega. Incluye dos pruebas en persona: una prueba de entretela hilvanada en la semana cuatro para refinar la estructura, y una prueba final antes de la entrega.",
     "faq.4.q": "\u00BFCu\u00E1l es la inversi\u00F3n esperada?",
-    "faq.4.a": "Nuestras comisiones comienzan a un nivel acorde con la construcci\u00F3n de grado Savile Row usando las telas m\u00E1s finas del mundo. Discutimos precios con transparencia durante su primera consulta \u2014 sin sorpresas, sin presi\u00F3n.",
+    "faq.4.a": "Cada comisi\u00F3n representa m\u00E1s de 35 horas de trabajo manual, dos pruebas en persona, telas de las casas textiles m\u00E1s distinguidas del mundo, y un patr\u00F3n personal archivado bajo su nombre. La inversi\u00F3n se discute con transparencia durante su consulta privada \u2014 sin sorpresas, sin presi\u00F3n.",
 
     // Footer
     "footer.discover": "Mant\u00E9ngase al D\u00EDa",
