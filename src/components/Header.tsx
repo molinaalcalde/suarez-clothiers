@@ -24,11 +24,11 @@ export default function Header() {
   }, [mobileOpen]);
 
   const navItems = [
-    { id: "wardrobe", key: "nav.collections" },
-    { id: "craft", key: "nav.craft" },
-    { id: "about", key: "nav.about" },
-    { id: "locations", key: "nav.locations" },
-    { id: "perspectives", key: "nav.patrons" },
+    { id: "wardrobe", key: "nav.collections", href: "#wardrobe" },
+    { id: "craft", key: "nav.craft", href: "#craft" },
+    { id: "about", key: "nav.about", href: "#about" },
+    { id: "locations", key: "nav.locations", href: "#locations" },
+    { id: "journal", key: "nav.journal", href: "/journal" },
   ];
 
   return (
@@ -45,7 +45,7 @@ export default function Header() {
           {navItems.map((item) => (
             <a
               key={item.id}
-              href={`#${item.id}`}
+              href={item.href}
               className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/80 uppercase hover:text-white transition-colors"
             >
               {t(item.key)}
@@ -74,7 +74,7 @@ export default function Header() {
             alt="Suarez Bespoke Tailors Crest"
             width={44}
             height={44}
-            className="h-10 md:h-11 w-auto object-contain invert contrast-150 brightness-125 mix-blend-screen"
+            className="h-10 md:h-11 w-auto object-contain brightness-0 invert drop-shadow-[0_0_8px_rgba(255,255,255,0.3)]"
             priority
             unoptimized
           />
@@ -115,10 +115,10 @@ export default function Header() {
         }`}
       >
         <nav className="flex flex-col items-center justify-center h-full gap-1 -mt-16">
-          {[...navItems, { id: "commission", key: "nav.appointment" }].map((item, i) => (
+          {[...navItems, { id: "commission", key: "nav.appointment", href: "#commission" }].map((item, i) => (
             <a
               key={item.id}
-              href={`#${item.id}`}
+              href={item.href}
               onClick={() => setMobileOpen(false)}
               className={`font-display text-[28px] leading-[48px] text-white/90 hover:text-white transition-colors ${
                 item.id === "commission" ? "mt-6 text-huntsman-oxblood hover:text-white" : ""

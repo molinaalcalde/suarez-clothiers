@@ -63,7 +63,7 @@ export default function Footer() {
         </div>
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/60 uppercase">{t("footer.copyright")}</span>
-          <Image src={LOGO_URL} alt="Suarez Bespoke Tailors Crest" width={40} height={40} className="h-10 w-auto object-contain invert contrast-150 brightness-125 mix-blend-screen" unoptimized />
+          <Image src={LOGO_URL} alt="Suarez Bespoke Tailors Crest" width={40} height={40} className="h-10 w-auto object-contain brightness-0 invert drop-shadow-[0_0_8px_rgba(255,255,255,0.3)]" unoptimized />
         </div>
       </div>
     </footer>
