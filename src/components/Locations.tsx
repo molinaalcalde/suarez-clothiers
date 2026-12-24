@@ -19,7 +19,7 @@ export default function Locations() {
           {locationCards.map((loc, i) => (
             <a key={i} href="#commission" className="group flex flex-col gap-2 active:scale-[0.98] transition-transform">
               <div className="aspect-[16/10] sm:aspect-[4/3] bg-huntsman-ivory overflow-hidden relative">
-                <Image src={loc.img} alt={loc.alt} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="(max-width: 640px) 100vw, 33vw" unoptimized />
+                <Image src={loc.img} alt={loc.alt} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="(max-width: 640px) 100vw, 33vw" />
               </div>
               <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-slate uppercase mt-1">{t(`locations.${i}.schedule`)}</span>
               <h3 className="font-display text-2xl leading-[30px] tracking-[-0.1px] text-huntsman-obsidian">{t(`locations.${i}.title`)}</h3>

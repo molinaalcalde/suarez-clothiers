@@ -1,6 +1,6 @@
 export const heroArenas = [
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrCRBLSIHMcVX3VVt6bTxAo9LdYgv7-yNHWdWAJHhl1TIsZv6mCL_9RT8qFbhGMl3DJbkZh-9bA-ytwhzUts5KV1ssUbukQNvNT1qznVi_xO4m8QY76yaytBNR1SDTeRiT1SagRM2lCVvOFtvzdiyeRh5ja2Ns4tTg1UMdv3tAQY8Cw7Fr4rRgEdBPKkVmpiKP29z87nrHFPbJfbt3CzhD1cgW_FiKKN8_lOk50nEk2rW_U1W7Dy4isAlO__BwkmIQ",
+    img: "/images/hero-cigar-lounge.jpg",
     alt: "Gentleman in bespoke double-breasted charcoal suit inside a private cigar lounge",
     eyebrow: "Season of Occasions \u00B7 Cigar Lounge",
     title: "Evening & Lounge Tailoring",
@@ -9,7 +9,7 @@ export const heroArenas = [
     label: "01 \u00B7 Cigar Lounge",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrCtP8Xe77YFkqm0Ta3m_Gvt5MAfQ9Wc9Ps_3HMEPS63QAvrGqW0hcJ3K4l12Yjvz3nE7TBuQLInReWYrHEyjElcZLS1ZDlHC1GgHuI8-pupq60JLZb_3Yk2OZByUgIDf_IevXoD_aMHJLsyHO35ocafElidfj_wRMC0xoWM4fDGsDLW7RHMGAEKHvNkIln6YcL_fZpSIfGkBP_PnFaF_0Vpez5Tjq94gVmJknC__5r3xvTWUzN0fdgxPEoPocE",
+    img: "/images/hero-golf.jpg",
     alt: "Tailored performance golf attire on country club terrace",
     eyebrow: "Country Club & Fairway \u00B7 Performance",
     title: "Fairway & Clubhouse",
@@ -18,7 +18,7 @@ export const heroArenas = [
     label: "02 \u00B7 Golf & Fairway",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrCdqlS0JXWdRpVy-GaQlrm0BL_Ikc3PUuVXU-jeGnTBhQT48jdg3WkkQhQKps-TfaoA3TyozpHTOKd1wPTNZMQkxHtKa9VZyUlvYDysudIozOXgFQ-4fvWYvactl3RIgc-5G-GI5WSpuIpeN3RolsxXzfQ0JpEp_3mb1c9r8M5GETncWae6SthIORfu3sYl5MHky0QF53qC-iw0XDw6LhKIHvSZDmosm_Ueecu7tZnYVNwZ3NR3FlRmiK3gBNZW",
+    img: "/images/hero-fine-dining.jpg",
     alt: "Gentleman in unstructured midnight navy cashmere sport coat at candlelit restaurant",
     eyebrow: "Fine Dining \u00B7 Spalla Camicia",
     title: "Weightless Cashmere",
@@ -27,7 +27,7 @@ export const heroArenas = [
     label: "03 \u00B7 Fine Dining",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrC9i_6ZFF8IRpno4CuH_TQim_NsbIDWRNO5_vbcwc_YRQvZqv1ZwB57FzO-awJXN482xqtEyhDOiOfq1qXGxCKF4YviQVkIXuZypsLL-hiskx1sniyfiDyfKR3gjuoYF2ZRZcxvdxFjGU6mbGst-Fh6RDe0v1_guOVjRq0FbJ5oqvufNDQFvsQRZ5HtNNMXx-r5sCeyZY2vW47N98SOtm78fkbU0cpma4b_k0pPkRBjjAYglyb5dFcfYFcYa0jL6g",
+    img: "/images/hero-gala.jpg",
     alt: "Gentleman in deep emerald velvet shawl-lapel dinner jacket at an evening gala",
     eyebrow: "Galas & Black Tie \u00B7 Evening Wear",
     title: "Velvet & Barathea",
@@ -90,21 +90,21 @@ export const wardrobeCards = [
 
 export const locationCards = [
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrDiHWQShpgHI1LANgnDx7On7yq0hOr5V3_wkifHGjjAhDHOY3wK4FeBAQCVO7uTnBW9Nv1jjpntPE62cCuXBOvyUW6wFr4dfAAwVW6Eg4gCrHLx4th_wI8PUhmwZvYQVVHCBiV5e7EWLbcBnUjq1Pu5DA-M54dyQYBTvig9Htgjrke2QsQXWects-fuUn1zmuymL_bw61AJ0ixc0ISKPmJui4Hmq60ZtZrRRK0K1edTKBzxe4WwisDUkA07j9q9TPGVqub0",
+    img: "/images/location-ny.jpg",
     alt: "New York & New Jersey Flagship Private Circuit",
     schedule: "Weekly \u00B7 Flagship",
     title: "New York & NJ",
     city: "New York / New Jersey",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrDMsBAKl8pYqo9oJ5zB1HFDPWm0myg2gqYOQONgRIMZvwPJf-kxxE75KFjMsYAy7qzUv6zPJKluWyBTrrsq9jEToZXEk7Oaei5zpfoMZVAbT9hhUvUXda1ZUS5tYct0O5sZbzxPU5iYE9rWyx5SlGqj6er-FjHbT-kvyjQW9DHl_p7pxQ1hAZk_IhL2U5CnwLpaxn9sCVphBc5iSf2cmTUZoJRO_DaLWpYGvzMtPqo4J4nAZMM8xXBvWlKR7VeAgM2Y",
+    img: "/images/location-palm-beach.jpg",
     alt: "Palm Beach and Miami Winter Country Club Circuit",
     schedule: "Jan 18\u201322 \u00B7 Winter",
     title: "Palm Beach",
     city: "Palm Beach \u00B7 Chicago \u00B7 Dallas \u00B7 LA",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrD8NKHaSPST5hs_cY0F15qhKQ4EYGZ6d59lj6Ff0r1sHiRg-6bNlbIdB88sJ0Y9GWtkBujDbi0VlA9Uijk6cVtrXGVA-Oga2xv96KI-yhZ-cMxtt_tf3FNw0efl4NanEacmXrCI3EACiEOGL0-A_p1oiu9ua4u1EcohOz7ufvlz38loJNDfEq6DBgoGlxMJSrR0cqPHiBiQOxmC39zaiUKbTtvuau-DxdO2AihTNC_nGT8rSi8rbue7hvR6m0ek",
+    img: "/images/location-trunk-shows.jpg",
     alt: "US Trunk Shows across Chicago, Dallas and Beverly Hills",
     schedule: "Seasonal \u00B7 USA",
     title: "US Trunk Shows",
@@ -255,6 +255,6 @@ export const faqItems = [
 
 export const LOGO_URL = "/images/logo-suarez.jpeg";
 
-export const CRAFT_IMG = "https://lh3.googleusercontent.com/aida/ALJJyrBqbtrYFXkpxXflp6PXN3C3pvqX2D2tosX_Ewaq0H4Ap_JqbfT_g-vNA-_qUDuKXRpez_VLL4ORquMGE2H_6b7p6picWP28K_se1zigySWoW3fRptZIUaT0exCg8I-jfs-rt5PTHEZzfWsnAC36gUxniepS26R-B3iPhI9LnClxYDMsTcHcG8ZeEKiEQj5r700a1YPgi0_HSa7kJvJc06Qt_3emFk5jiX9Z9jKn00Lv288sD_r9c5TgQ4hkbqVxTv4";
+export const CRAFT_IMG = "/images/craft.jpg";
 
-export const APPOINTMENT_IMG = "https://lh3.googleusercontent.com/aida/ALJJyrBxFCwHjW0lSSICM-A6LDu9PYqCj5utDN1fH8CpXABvQgjR-wJuTEfdNatAepmBGirCl9I0R-piih2szVEWOfWPpsYDR3svOPFc0gmjccUUMRXehZkmOnmsUf0dxP1cxghaGThjjAB96XPzM_O1IEbNycneXqaJgwKENFwzGkf1Xtc76dexR0GIrOmPFeF8rpqf5aLLZExuyu817J-xiDm6amqteSEcEBKu5hCPIkQNuomCb6GjGJWblWvCpGoI9fo";
+export const APPOINTMENT_IMG = "/images/appointment.jpg";

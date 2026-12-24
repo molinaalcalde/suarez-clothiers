@@ -50,7 +50,6 @@ export default function JournalPreview() {
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 1024px) 100vw, 60vw"
-                  unoptimized
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 md:p-8">
@@ -76,7 +75,6 @@ export default function JournalPreview() {
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                     sizes="150px"
-                    unoptimized
                   />
                 </div>
                 <div className="flex flex-col gap-1.5 sm:gap-2 py-0.5 sm:py-1 min-w-0">

@@ -9,7 +9,7 @@ export default function CraftBanner() {
 
   return (
     <section id="craft" className="relative min-h-[400px] sm:min-h-[440px] flex items-center justify-center text-center overflow-hidden bg-huntsman-obsidian">
-      <Image src={CRAFT_IMG} alt="Master tailor Suarez inspecting bespoke lapel construction" fill className="object-cover object-center" sizes="100vw" unoptimized />
+      <Image src={CRAFT_IMG} alt="Master tailor Suarez inspecting bespoke lapel construction" fill className="object-cover object-center" sizes="100vw" />
       <div className="absolute inset-0 bg-black/55" />
       <div className="relative z-10 max-w-2xl mx-auto px-5 sm:px-4 flex flex-col items-center gap-4 py-16 sm:py-20">
         <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/90 uppercase">{t("craft.eyebrow")}</span>
