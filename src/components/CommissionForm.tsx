@@ -5,8 +5,8 @@ import { useLang } from "@/lib/LangContext";
 
 type Selections = { garment: string; cloth: string; arena: string; city: string };
 
-const garmentIcons = ["checkroom", "sports_golf", "restaurant", "nightlife"];
-const garmentValues = ["Full Bespoke Suit", "Golf & Country Club", "Sport Coat & Trousers", "Evening & Velvet Dinner Jacket"];
+const garmentIcons = ["checkroom", "styler", "ac_unit", "local_fire_department", "nightlife", "content_cut"];
+const garmentValues = ["Full Bespoke Suit", "Sport Coat & Trousers", "Overcoat or Topcoat", "Outerwear", "Evening & Velvet Dinner Jacket", "Shirts & Accessories"];
 const clothValues = ["Loro Piana · 260g Super 150s", "Dormeuil · 310g High-Twist", "Silk Velvet & Barathea", "Curated Swatch Session"];
 const cityValues = ["New York / New Jersey", "Palm Beach · Chicago · Dallas · LA"];
 
@@ -149,8 +149,8 @@ export default function CommissionForm() {
                 </div>
                 <div>
                   <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/40 uppercase block mb-3">Occasion</span>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                    {[0, 1, 2, 3].map((i) => {
+                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                    {[0, 1, 2, 3, 4, 5].map((i) => {
                       const val = t(`commission.arena.${i}`);
                       return (
                         <button key={i} onClick={() => pick("arena", val)} className={`text-left p-4 rounded-sm transition-all duration-300 ${

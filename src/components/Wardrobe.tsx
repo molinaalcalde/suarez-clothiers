@@ -17,7 +17,7 @@ export default function Wardrobe() {
           </div>
           <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-slate uppercase">{t("wardrobe.tagline")}</span>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {wardrobeCards.map((card, i) => (
             <a key={i} href="#commission" className="group relative aspect-[3/4] overflow-hidden flex items-end justify-center text-center">
               <Image src={card.img} alt={card.alt} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" unoptimized />
