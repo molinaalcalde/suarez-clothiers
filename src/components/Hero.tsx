@@ -30,7 +30,7 @@ export default function Hero() {
   return (
     <section id="top" className="relative min-h-[100dvh] flex flex-col justify-between overflow-hidden bg-huntsman-obsidian">
       {heroArenas.map((a, i) => (
-        <Image key={i} src={a.img} alt={a.alt} fill className={`object-cover object-center transition-opacity duration-1000 ${i === activeIdx ? "opacity-100" : "opacity-0"}`} priority={i === 0} sizes="100vw" />
+        <Image key={i} src={a.img} alt={a.alt} fill className={`object-cover object-center transition-opacity duration-1000 ${i === activeIdx ? "opacity-100" : "opacity-0"}`} priority={i === 0} sizes="100vw" unoptimized />
       ))}
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/35 to-black/75" />
 

@@ -123,7 +123,7 @@ export default function JournalArticlePage({ article }: { article: JournalArticl
 
       {/* Hero */}
       <section className="relative min-h-[50vh] md:min-h-[60vh] flex items-end overflow-hidden bg-huntsman-obsidian">
-        <Image src={article.image} alt={title} fill className="object-cover" sizes="100vw" priority />
+        <Image src={article.image} alt={title} fill className="object-cover" sizes="100vw" priority unoptimized />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20" />
         <div className="relative z-10 max-w-3xl mx-auto px-4 md:px-8 pb-12 pt-32 w-full">
           <div className="flex items-center gap-3 mb-4">
@@ -232,7 +232,7 @@ export default function JournalArticlePage({ article }: { article: JournalArticl
                 return (
                   <Link key={a.id} href={`/journal/${a.slug}`} className="group flex flex-col gap-3">
                     <div className="aspect-[16/10] relative overflow-hidden">
-                      <Image src={a.image} alt={rTitle} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="33vw" />
+                      <Image src={a.image} alt={rTitle} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="33vw" unoptimized />
                     </div>
                     <span className="font-body text-[10px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase">{rCat}</span>
                     <h3 className="font-display text-xl leading-6 text-huntsman-obsidian group-hover:text-huntsman-oxblood transition-colors">{rTitle}</h3>
