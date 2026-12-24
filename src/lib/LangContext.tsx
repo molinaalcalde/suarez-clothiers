@@ -180,6 +180,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.confirmed.title": "Your personal pattern number has been reserved.",
     "commission.confirmed.desc": "Suarez will confirm your private fitting within 24 hours. A curated cloth portfolio matching your selections is already being prepared.",
 
+    // Journal
+    "journal.eyebrow": "From the Cutting Table",
+    "journal.title": "The Suarez Journal",
+    "journal.viewAll": "View All Articles",
+
     // Testimonials
     "testimonials.eyebrow": "From Our Cutting Book",
     "testimonials.0.name": "Richard S.",
@@ -405,6 +410,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.confirmed.label": "Ticket de Corte Registrado",
     "commission.confirmed.title": "Su n\u00FAmero de patr\u00F3n personal ha sido reservado.",
     "commission.confirmed.desc": "Suarez confirmar\u00E1 su prueba privada en 24 horas. Un portafolio de telas curado seg\u00FAn sus selecciones ya est\u00E1 siendo preparado.",
+
+    // Journal
+    "journal.eyebrow": "Desde la Mesa de Corte",
+    "journal.title": "El Diario Suarez",
+    "journal.viewAll": "Ver Todos los Art\u00EDculos",
 
     // Testimonials
     "testimonials.eyebrow": "De Nuestro Libro de Corte",

@@ -5,6 +5,7 @@ import CraftBanner from "@/components/CraftBanner";
 import About from "@/components/About";
 import PrivateAppointment from "@/components/PrivateAppointment";
 import Locations from "@/components/Locations";
+import JournalPreview from "@/components/JournalPreview";
 import CommissionForm from "@/components/CommissionForm";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
@@ -20,6 +21,7 @@ export default function Home() {
         <PrivateAppointment />
         <About />
         <Locations />
+        <JournalPreview />
         <Testimonials />
         <CommissionForm />
         <FAQ />

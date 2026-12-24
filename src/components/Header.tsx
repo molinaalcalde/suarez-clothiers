@@ -74,7 +74,7 @@ export default function Header() {
             alt="Suarez Bespoke Tailors Crest"
             width={44}
             height={44}
-            className="h-10 md:h-11 w-auto object-contain brightness-0 invert drop-shadow-[0_0_8px_rgba(255,255,255,0.3)]"
+            className="h-12 md:h-14 w-auto object-contain invert contrast-200 brightness-150 mix-blend-screen"
             priority
             unoptimized
           />
