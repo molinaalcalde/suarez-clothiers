@@ -69,7 +69,7 @@ The result is a jacket that improves with wear. The canvas molds to your body ov
 If you wear suits regularly for business, cigars, fine dining, or formal events, full-canvas construction is not a luxury \u2014 it is the minimum standard. The garment lasts three to five times longer than fused alternatives, fits better from the first wearing, and continues to improve over its lifetime.
 
 A bespoke full-canvas suit from Suarez represents approximately 35 hours of handwork, two in-person fittings, and cloth from mills like Loro Piana and Dormeuil. The investment is discussed during your private consultation.`,
-    image: "/images/craft.jpg",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrBqbtrYFXkpxXflp6PXN3C3pvqX2D2tosX_Ewaq0H4Ap_JqbfT_g-vNA-_qUDuKXRpez_VLL4ORquMGE2H_6b7p6picWP28K_se1zigySWoW3fRptZIUaT0exCg8I-jfs-rt5PTHEZzfWsnAC36gUxniepS26R-B3iPhI9LnClxYDMsTcHcG8ZeEKiEQj5r700a1YPgi0_HSa7kJvJc06Qt_3emFk5jiX9Z9jKn00Lv288sD_r9c5TgQ4hkbqVxTv4",
     date: "2026-12-20",
     author: "Suarez e Hijos",
     readTime: 6,
@@ -123,7 +123,7 @@ A cigar lounge jacket should be built for seated comfort:
 - **Accessories**: Pocket square in muted silk, dress watch with leather strap
 
 The cigar lounge rewards restraint. The goal is to look like you dress this well every day \u2014 not like you dressed up for tonight.`,
-    image: "/images/hero-cigar-lounge.jpg",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrCRBLSIHMcVX3VVt6bTxAo9LdYgv7-yNHWdWAJHhl1TIsZv6mCL_9RT8qFbhGMl3DJbkZh-9bA-ytwhzUts5KV1ssUbukQNvNT1qznVi_xO4m8QY76yaytBNR1SDTeRiT1SagRM2lCVvOFtvzdiyeRh5ja2Ns4tTg1UMdv3tAQY8Cw7Fr4rRgEdBPKkVmpiKP29z87nrHFPbJfbt3CzhD1cgW_FiKKN8_lOk50nEk2rW_U1W7Dy4isAlO__BwkmIQ",
     date: "2026-12-15",
     author: "Suarez e Hijos",
     readTime: 5,
@@ -184,7 +184,7 @@ Dormeuil's high-twist cloths are engineered for the gentleman who needs his suit
 The honest answer: it depends on how you live. If your week is boardrooms, restaurant tables, and cigar lounges, Loro Piana's refinement is hard to beat. If you travel frequently, play golf, or simply need a suit that keeps its composure through a 14-hour day, Dormeuil is the smarter choice.
 
 Many Suarez clients commission both \u2014 a Loro Piana suit for evenings and a Dormeuil for the days that demand performance. During your fitting, Suarez brings curated swatch books from both mills so you can touch, compare, and decide in person.`,
-    image: "/images/appointment.jpg",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrBxFCwHjW0lSSICM-A6LDu9PYqCj5utDN1fH8CpXABvQgjR-wJuTEfdNatAepmBGirCl9I0R-piih2szVEWOfWPpsYDR3svOPFc0gmjccUUMRXehZkmOnmsUf0dxP1cxghaGThjjAB96XPzM_O1IEbNycneXqaJgwKENFwzGkf1Xtc76dexR0GIrOmPFeF8rpqf5aLLZExuyu817J-xiDm6amqteSEcEBKu5hCPIkQNuomCb6GjGJWblWvCpGoI9fo",
     date: "2026-12-10",
     author: "Suarez e Hijos",
     readTime: 7,
@@ -245,7 +245,7 @@ The cloth selection for black tie is narrower than daywear but no less important
 If you attend more than two black-tie events per year, a bespoke dinner jacket is worth the investment. Ready-to-wear evening wear is typically the worst-fitting category in menswear \u2014 the proportions are designed for display mannequins, not real bodies.
 
 A bespoke dinner jacket from Suarez is built with the same full-canvas construction as our day suits, with hand-turned grosgrain or satin edges, silk-covered buttons, and a silhouette cut specifically for how you stand and move in formal settings.`,
-    image: "/images/hero-gala.jpg",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrC9i_6ZFF8IRpno4CuH_TQim_NsbIDWRNO5_vbcwc_YRQvZqv1ZwB57FzO-awJXN482xqtEyhDOiOfq1qXGxCKF4YviQVkIXuZypsLL-hiskx1sniyfiDyfKR3gjuoYF2ZRZcxvdxFjGU6mbGst-Fh6RDe0v1_guOVjRq0FbJ5oqvufNDQFvsQRZ5HtNNMXx-r5sCeyZY2vW47N98SOtm78fkbU0cpma4b_k0pPkRBjjAYglyb5dFcfYFcYa0jL6g",
     date: "2026-12-05",
     author: "Suarez e Hijos",
     readTime: 8,

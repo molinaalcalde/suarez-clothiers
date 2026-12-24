@@ -11,7 +11,7 @@ export default function PrivateAppointment() {
     <section className="bg-huntsman-ivory border-b border-huntsman-stone">
       <div className="max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-2">
         <div className="aspect-[16/10] sm:aspect-[4/3] lg:aspect-auto lg:min-h-[520px] overflow-hidden relative">
-          <Image src={APPOINTMENT_IMG} alt="Hand-padded horsehair canvas and Milanese buttonhole detail" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+          <Image src={APPOINTMENT_IMG} alt="Hand-padded horsehair canvas and Milanese buttonhole detail" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" unoptimized />
         </div>
         <div className="px-5 sm:px-8 py-14 sm:py-20 md:px-12 flex flex-col justify-center gap-5 sm:gap-6">
           <div className="flex flex-col gap-2">
