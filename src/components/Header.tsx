@@ -75,7 +75,6 @@ export default function Header() {
             height={44}
             className="h-10 md:h-12 w-auto object-contain rounded-sm"
             priority
-            unoptimized
           />
         </a>
 
