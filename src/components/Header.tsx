@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { LOGO_URL } from "@/lib/data";
 import { useLang } from "@/lib/LangContext";
@@ -9,6 +10,8 @@ export default function Header() {
   const { lang, setLang, t } = useLang();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+  const isHome = pathname === "/";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -22,11 +25,12 @@ export default function Header() {
     return () => { document.body.style.overflow = ""; };
   }, [mobileOpen]);
 
+  const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
   const navItems = [
-    { id: "wardrobe", key: "nav.collections", href: "#wardrobe" },
-    { id: "craft", key: "nav.craft", href: "#craft" },
-    { id: "about", key: "nav.about", href: "#about" },
-    { id: "locations", key: "nav.locations", href: "#locations" },
+    { id: "wardrobe", key: "nav.collections", href: anchor("#wardrobe") },
+    { id: "craft", key: "nav.craft", href: anchor("#craft") },
+    { id: "about", key: "nav.about", href: anchor("#about") },
+    { id: "locations", key: "nav.locations", href: anchor("#locations") },
     { id: "journal", key: "nav.journal", href: "/journal" },
   ];
 
@@ -65,7 +69,7 @@ export default function Header() {
 
         {/* Center: Logo */}
         <a
-          href="#top"
+          href="/"
           className="absolute left-1/2 -translate-x-1/2 flex items-center justify-center"
         >
           <Image
@@ -96,7 +100,7 @@ export default function Header() {
             </button>
           </div>
           <a
-            href="#commission"
+            href={anchor("#commission")}
             className="hidden sm:inline-flex items-center gap-2 text-white border border-white/50 px-5 py-2.5 hover:bg-white hover:text-huntsman-obsidian transition-all duration-300 active:scale-95"
           >
             <span className="font-body text-[10px] leading-[14px] tracking-[2px] font-semibold uppercase">
@@ -113,7 +117,7 @@ export default function Header() {
         }`}
       >
         <nav className="flex flex-col items-center justify-center h-full gap-2 -mt-16 px-8">
-          {[...navItems, { id: "commission", key: "nav.appointment", href: "#commission" }].map((item, i) => (
+          {[...navItems, { id: "commission", key: "nav.appointment", href: anchor("#commission") }].map((item, i) => (
             <a
               key={item.id}
               href={item.href}
