@@ -26,11 +26,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://suarezclothiers.com"),
   title: {
-    default: "Suarez Clothiers | Bespoke Menswear — Golf, Dining, Galas & Cigar Club",
-    template: "%s | Suarez Clothiers",
+    default: "Suarez e Hijos | Bespoke Menswear — Golf, Dining, Galas & Cigar Club",
+    template: "%s | Suarez e Hijos",
   },
   description:
-    "Suarez Clothiers crafts bespoke full-canvas suits, performance golf tailoring, fine-dining sport coats, black-tie dinner jackets, and cigar-lounge attire by private appointment across New York, Palm Beach, Chicago, Dallas, and Beverly Hills.",
+    "Suarez e Hijos crafts bespoke full-canvas suits, performance golf tailoring, fine-dining sport coats, black-tie dinner jackets, and cigar-lounge attire by private appointment across New York, Palm Beach, Chicago, Dallas, and Beverly Hills.",
   keywords: [
     "bespoke suits",
     "custom tailoring",
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
     "custom suits New York",
     "bespoke tailor USA",
   ],
-  authors: [{ name: "Suarez Clothiers" }],
-  creator: "Suarez Clothiers",
-  publisher: "Suarez Clothiers",
+  authors: [{ name: "Suarez e Hijos" }],
+  creator: "Suarez e Hijos",
+  publisher: "Suarez e Hijos",
   robots: {
     index: true,
     follow: true,
@@ -68,8 +68,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     alternateLocale: "es_US",
-    siteName: "Suarez Clothiers",
-    title: "Suarez Clothiers — Bespoke Tailoring for Golf, Fine Dining, Galas & Cigar Lounges",
+    siteName: "Suarez e Hijos",
+    title: "Suarez e Hijos — Bespoke Tailoring for Golf, Fine Dining, Galas & Cigar Lounges",
     description:
       "Private-appointment Savile-grade bespoke menswear engineered to your posture across the United States.",
     images: [
@@ -77,13 +77,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Suarez Clothiers — Bespoke Menswear",
+        alt: "Suarez e Hijos — Bespoke Menswear",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Suarez Clothiers — Bespoke Menswear",
+    title: "Suarez e Hijos — Bespoke Menswear",
     description:
       "Private-appointment Savile-grade bespoke menswear across New York, Palm Beach, Chicago, Dallas, and Beverly Hills.",
     images: ["/og-image.jpg"],
@@ -109,8 +109,8 @@ const jsonLd = {
     {
       "@type": "ProfessionalService",
       "@id": "https://suarezclothiers.com/#business",
-      name: "Suarez Clothiers",
-      alternateName: "Suarez — Suarez Clothiers",
+      name: "Suarez e Hijos",
+      alternateName: "Suarez — Suarez e Hijos",
       description:
         "Bespoke menswear house crafting structured full-canvas suits, performance golf tailoring, evening black-tie, and loungewear by private appointment.",
       url: "https://suarezclothiers.com",
@@ -118,8 +118,8 @@ const jsonLd = {
       email: "concierge@suarezclothiers.com",
       founder: {
         "@type": "Person",
-        name: "Felix Suarez",
-        jobTitle: "Master Bespoke Tailor",
+        name: "Suarez e Hijos",
+        jobTitle: "Bespoke Tailoring House",
       },
       areaServed: [
         { "@type": "City", name: "New York" },
@@ -144,7 +144,7 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": "https://suarezclothiers.com/#website",
       url: "https://suarezclothiers.com",
-      name: "Suarez Clothiers",
+      name: "Suarez e Hijos",
       description: "Bespoke menswear by private appointment across the United States.",
       publisher: { "@id": "https://suarezclothiers.com/#business" },
       inLanguage: ["en-US", "es-US"],
@@ -153,7 +153,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://suarezclothiers.com/#webpage",
       url: "https://suarezclothiers.com",
-      name: "Suarez Clothiers | Bespoke Menswear",
+      name: "Suarez e Hijos | Bespoke Menswear",
       isPartOf: { "@id": "https://suarezclothiers.com/#website" },
       about: { "@id": "https://suarezclothiers.com/#business" },
       description:

@@ -90,7 +90,7 @@ export default function JournalArticlePage({ article }: { article: JournalArticl
     image: article.image,
     datePublished: article.date,
     author: { "@type": "Organization", name: article.author },
-    publisher: { "@type": "Organization", name: "Suarez Clothiers" },
+    publisher: { "@type": "Organization", name: "Suarez e Hijos" },
     timeRequired: `PT${article.readTime}M`,
     inLanguage: lang,
     articleSection: categoryLabel,

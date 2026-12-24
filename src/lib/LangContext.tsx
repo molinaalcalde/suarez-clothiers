@@ -70,13 +70,13 @@ const translations: Record<Locale, Record<string, string>> = {
     // Craft Banner
     "craft.eyebrow": "The Bespoke Standard",
     "craft.title": "35 Hours. 28 Measurements. One Pattern. Yours.",
-    "craft.description": "Every garment is bespoke. No made-to-measure. No off-the-rack. No exceptions. Suarez reads your shoulder pitch, your natural stance, the way you hold a glass or address a ball. Twenty-eight posture measurements become a floating horsehair canvas pattern \u2014 cut by hand, archived under your name, refined with every commission.",
+    "craft.description": "Every garment is bespoke. No made-to-measure. No off-the-rack. No exceptions. Suarez e Hijos reads your shoulder pitch, your natural stance, the way you hold a glass or address a ball. Twenty-eight posture measurements become a floating horsehair canvas pattern \u2014 cut by hand, archived under your name, refined with every commission.",
     "craft.cta": "Begin Your Commission",
 
     // Private Appointment
-    "appointment.eyebrow": "The Suarez Experience",
+    "appointment.eyebrow": "The Suarez e Hijos Experience",
     "appointment.title": "Your Fitting. Your Schedule. Your World.",
-    "appointment.description": "No showroom. No retail floor. Suarez brings curated cloth books from Loro Piana, Dormeuil, and Holland & Sherry directly to your office, club, or residence. One-on-one, unhurried, and built entirely around you.",
+    "appointment.description": "No showroom. No retail floor. Suarez e Hijos brings curated cloth books from Loro Piana, Dormeuil, and Holland & Sherry directly to your office, club, or residence. One-on-one, unhurried, and built entirely around you.",
     "appointment.step1.label": "01 \u00B7 Week One",
     "appointment.step1.text": "28 Posture Measurements",
     "appointment.step2.label": "02 \u00B7 Week Four",
@@ -86,11 +86,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "appointment.cta": "Schedule Your Fitting",
 
     // About
-    "about.eyebrow": "The Man Behind the Pattern",
-    "about.title": "One Cutter. One Standard. No Delegation.",
-    "about.imgAlt": "Master tailor Felix Suarez at the cutting table",
-    "about.p1": "Felix Suarez cuts every pattern himself. No delegation, no production line, no junior hands on your cloth. Each commission passes through one set of eyes and one pair of shears \u2014 from first measurement to final pressing.",
-    "about.p2": "Trained in the Savile Row tradition of full-canvas construction, Suarez built his practice around a simple conviction: a gentleman deserves to be dressed by the person who reads his posture, not someone who reads a spec sheet. That conviction travels with him \u2014 from Manhattan offices to Palm Beach clubs to Chicago hotel suites.",
+    "about.eyebrow": "The House Behind the Pattern",
+    "about.title": "One Family. One Standard. No Delegation.",
+    "about.imgAlt": "Master tailors at Suarez e Hijos cutting table",
+    "about.p1": "At Suarez e Hijos, every pattern is cut by hand within the family. No delegation, no production line, no junior hands on your cloth. Each commission passes through one standard and one tradition \u2014 from first measurement to final pressing.",
+    "about.p2": "Founded on the Savile Row tradition of full-canvas construction, Suarez e Hijos was built on a simple conviction: a gentleman deserves to be dressed by the house that reads his posture, not one that reads a spec sheet. That conviction travels with us \u2014 from Manhattan offices to Palm Beach clubs to Chicago hotel suites.",
     "about.stat.0.number": "28",
     "about.stat.0.label": "Posture Measurements",
     "about.stat.1.number": "35+",
@@ -101,7 +101,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Locations
     "locations.eyebrow": "The Private Client Circuit",
-    "locations.title": "Suarez Fits Where You Live \u2014 Not Where We Lease",
+    "locations.title": "Suarez e Hijos Fits Where You Live \u2014 Not Where We Lease",
     "locations.description": "Manhattan weekly. Palm Beach in winter. Your office, your club, your residence. No showroom overhead. No retail markup. Just a cutter, his cloth books, and your calendar.",
     "locations.0.schedule": "Weekly \u00B7 Home Base",
     "locations.0.title": "New York & NJ",
@@ -192,7 +192,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.ticket.craftDesc": "35+ hours of handwork \u00B7 2 private fittings \u00B7 7-week delivery",
     "commission.confirmed.label": "Cutting Ticket Registered",
     "commission.confirmed.title": "Your personal pattern number has been reserved.",
-    "commission.confirmed.desc": "Suarez will confirm your private fitting within 24 hours. A curated cloth portfolio matching your selections is already being prepared.",
+    "commission.confirmed.desc": "Suarez e Hijos will confirm your private fitting within 24 hours. A curated cloth portfolio matching your selections is already being prepared.",
 
     // Journal
     "journal.eyebrow": "Cloth, Craft & Occasion",
@@ -203,7 +203,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "testimonials.eyebrow": "From Our Cutting Book",
     "testimonials.0.name": "Richard S.",
     "testimonials.0.role": "Managing Partner \u00B7 Manhattan",
-    "testimonials.0.quote": "\u201CWhether I\u2019m in the cedar room with a Montecristo or walking into a boardroom, Suarez\u2019s double-breasted cut sits perfectly. No pulling, no adjusting. Just confidence.\u201D",
+    "testimonials.0.quote": "\u201CWhether I\u2019m in the cedar room with a Montecristo or walking into a boardroom, Suarez e Hijos\u2019 double-breasted cut sits perfectly. No pulling, no adjusting. Just confidence.\u201D",
     "testimonials.0.location": "01 \u00B7 New York",
     "testimonials.0.garment": "6\u00D72 Flannel \u00B7 Cigar Lounge",
     "testimonials.1.name": "David C.",
@@ -249,7 +249,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "footer.locations.nyDesc": "Weekly Private Fittings",
     "footer.locations.trunk": "US Trunk Shows",
     "footer.locations.trunkDesc": "Palm Beach \u00B7 Chicago \u00B7 Dallas \u00B7 Beverly Hills",
-    "footer.copyright": "\u00A9 2027 Suarez Clothiers. All Rights Reserved.",
+    "footer.copyright": "\u00A9 2027 Suarez e Hijos. All Rights Reserved.",
 
     // 404
     "notfound.eyebrow": "Page Not Found",
@@ -315,13 +315,13 @@ const translations: Record<Locale, Record<string, string>> = {
     // Craft Banner
     "craft.eyebrow": "El Est\u00E1ndar Bespoke",
     "craft.title": "35 Horas. 28 Medidas. Un Patr\u00F3n. Suyo.",
-    "craft.description": "Cada prenda es bespoke. Sin semi-medida. Sin confecci\u00F3n. Sin excepciones. Suarez lee la inclinaci\u00F3n de sus hombros, su postura natural, la forma en que sostiene una copa o se dirige a la bola. Veintiocho mediciones posturales se convierten en un patr\u00F3n de entretela flotante de crin \u2014 cortado a mano, archivado bajo su nombre, perfeccionado con cada comisi\u00F3n.",
+    "craft.description": "Cada prenda es bespoke. Sin semi-medida. Sin confecci\u00F3n. Sin excepciones. Suarez e Hijos lee la inclinaci\u00F3n de sus hombros, su postura natural, la forma en que sostiene una copa o se dirige a la bola. Veintiocho mediciones posturales se convierten en un patr\u00F3n de entretela flotante de crin \u2014 cortado a mano, archivado bajo su nombre, perfeccionado con cada comisi\u00F3n.",
     "craft.cta": "Iniciar Su Comisi\u00F3n",
 
     // Private Appointment
-    "appointment.eyebrow": "La Experiencia Suarez",
+    "appointment.eyebrow": "La Experiencia Suarez e Hijos",
     "appointment.title": "Su Prueba. Su Horario. Su Mundo.",
-    "appointment.description": "Sin showroom. Sin piso de venta. Suarez lleva libros de telas curados de Loro Piana, Dormeuil y Holland & Sherry directamente a su oficina, club o residencia. Uno a uno, sin prisa, y construido enteramente alrededor de usted.",
+    "appointment.description": "Sin showroom. Sin piso de venta. Suarez e Hijos lleva libros de telas curados de Loro Piana, Dormeuil y Holland & Sherry directamente a su oficina, club o residencia. Uno a uno, sin prisa, y construido enteramente alrededor de usted.",
     "appointment.step1.label": "01 \u00B7 Semana Uno",
     "appointment.step1.text": "28 Medidas Posturales",
     "appointment.step2.label": "02 \u00B7 Semana Cuatro",
@@ -331,11 +331,11 @@ const translations: Record<Locale, Record<string, string>> = {
     "appointment.cta": "Agendar Su Prueba",
 
     // About
-    "about.eyebrow": "El Hombre Detr\u00E1s del Patr\u00F3n",
-    "about.title": "Un Solo Cortador. Un Solo Est\u00E1ndar. Sin Delegaci\u00F3n.",
-    "about.imgAlt": "Maestro sastre Felix Suarez en la mesa de corte",
-    "about.p1": "Felix Suarez corta cada patr\u00F3n personalmente. Sin delegaci\u00F3n, sin l\u00EDnea de producci\u00F3n, sin manos junior sobre su tela. Cada comisi\u00F3n pasa por un solo par de ojos y un solo par de tijeras \u2014 desde la primera medici\u00F3n hasta el planchado final.",
-    "about.p2": "Formado en la tradici\u00F3n de construcci\u00F3n full-canvas de Savile Row, Suarez construy\u00F3 su pr\u00E1ctica sobre una convicci\u00F3n simple: un caballero merece ser vestido por quien lee su postura, no por quien lee una hoja de especificaciones. Esa convicci\u00F3n viaja con \u00E9l \u2014 de oficinas en Manhattan a clubes en Palm Beach y suites de hotel en Chicago.",
+    "about.eyebrow": "La Casa Detr\u00E1s del Patr\u00F3n",
+    "about.title": "Una Familia. Un Solo Est\u00E1ndar. Sin Delegaci\u00F3n.",
+    "about.imgAlt": "Maestros sastres en la mesa de corte de Suarez e Hijos",
+    "about.p1": "En Suarez e Hijos, cada patr\u00F3n se corta a mano dentro de la familia. Sin delegaci\u00F3n, sin l\u00EDnea de producci\u00F3n, sin manos junior sobre su tela. Cada comisi\u00F3n pasa por un solo est\u00E1ndar y una sola tradici\u00F3n \u2014 desde la primera medici\u00F3n hasta el planchado final.",
+    "about.p2": "Fundada sobre la tradici\u00F3n de construcci\u00F3n full-canvas de Savile Row, Suarez e Hijos se construy\u00F3 sobre una convicci\u00F3n simple: un caballero merece ser vestido por la casa que lee su postura, no por una que lee una hoja de especificaciones. Esa convicci\u00F3n viaja con nosotros \u2014 de oficinas en Manhattan a clubes en Palm Beach y suites de hotel en Chicago.",
     "about.stat.0.number": "28",
     "about.stat.0.label": "Medidas Posturales",
     "about.stat.1.number": "35+",
@@ -346,7 +346,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Locations
     "locations.eyebrow": "El Circuito del Cliente Privado",
-    "locations.title": "Suarez Lo Viste Donde Usted Vive \u2014 No Donde Alquilamos",
+    "locations.title": "Suarez e Hijos Lo Viste Donde Usted Vive \u2014 No Donde Alquilamos",
     "locations.description": "Manhattan cada semana. Palm Beach en invierno. Su oficina, su club, su residencia. Sin gastos de showroom. Sin sobreprecio de retail. Solo un cortador, sus libros de telas y su agenda.",
     "locations.0.schedule": "Semanal \u00B7 Sede Principal",
     "locations.0.title": "Nueva York y NJ",
@@ -437,7 +437,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.ticket.craftDesc": "35+ horas de trabajo manual \u00B7 2 pruebas privadas \u00B7 7 semanas de entrega",
     "commission.confirmed.label": "Ticket de Corte Registrado",
     "commission.confirmed.title": "Su n\u00FAmero de patr\u00F3n personal ha sido reservado.",
-    "commission.confirmed.desc": "Suarez confirmar\u00E1 su prueba privada en 24 horas. Un portafolio de telas curado seg\u00FAn sus selecciones ya est\u00E1 siendo preparado.",
+    "commission.confirmed.desc": "Suarez e Hijos confirmar\u00E1 su prueba privada en 24 horas. Un portafolio de telas curado seg\u00FAn sus selecciones ya est\u00E1 siendo preparado.",
 
     // Journal
     "journal.eyebrow": "Tela, Oficio y Ocasi\u00F3n",
@@ -448,7 +448,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "testimonials.eyebrow": "De Nuestro Libro de Corte",
     "testimonials.0.name": "Richard S.",
     "testimonials.0.role": "Socio Director \u00B7 Manhattan",
-    "testimonials.0.quote": "\u201CYa sea en la sala de cedro con un Montecristo o entrando a una junta directiva, el corte de doble botonadura de Suarez queda perfecto. Sin tirones, sin ajustes. Solo confianza.\u201D",
+    "testimonials.0.quote": "\u201CYa sea en la sala de cedro con un Montecristo o entrando a una junta directiva, el corte de doble botonadura de Suarez e Hijos queda perfecto. Sin tirones, sin ajustes. Solo confianza.\u201D",
     "testimonials.0.location": "01 \u00B7 Nueva York",
     "testimonials.0.garment": "Franela 6\u00D72 \u00B7 Sal\u00F3n de Puros",
     "testimonials.1.name": "David C.",
@@ -494,7 +494,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "footer.locations.nyDesc": "Pruebas Privadas Semanales",
     "footer.locations.trunk": "Trunk Shows EE.UU.",
     "footer.locations.trunkDesc": "Palm Beach \u00B7 Chicago \u00B7 Dallas \u00B7 Beverly Hills",
-    "footer.copyright": "\u00A9 2027 Suarez Clothiers. Todos los Derechos Reservados.",
+    "footer.copyright": "\u00A9 2027 Suarez e Hijos. Todos los Derechos Reservados.",
 
     // 404
     "notfound.eyebrow": "P\u00E1gina No Encontrada",

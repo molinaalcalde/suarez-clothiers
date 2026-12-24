@@ -4,7 +4,7 @@ export const heroArenas = [
     alt: "Gentleman in bespoke double-breasted charcoal suit inside a private cigar lounge",
     eyebrow: "Season of Occasions \u00B7 Cigar Lounge",
     title: "Evening & Lounge Tailoring",
-    sub: "Full-canvas double-breasted flannel and chalkstripe silhouettes cut by Suarez for private cigar clubs, fine dining, golf, and black-tie invitations.",
+    sub: "Full-canvas double-breasted flannel and chalkstripe silhouettes cut by Suarez e Hijos for private cigar clubs, fine dining, golf, and black-tie invitations.",
     garment: "Full Bespoke Suit",
     label: "01 \u00B7 Cigar Lounge",
   },
@@ -179,7 +179,7 @@ export const clothOptions = [
   {
     label: "In-Person Books",
     title: "Review Swatches Together",
-    description: "Suarez brings curated mill books to your private appointment.",
+    description: "Suarez e Hijos brings curated mill books to your private appointment.",
     value: "Curated Swatch Session",
   },
 ];
@@ -210,7 +210,7 @@ export const patrons = [
   {
     name: "Richard Sterling",
     role: "Managing Partner \u00B7 Manhattan Cigar Club",
-    quote: "\u201CWhether I am seated in the cedar room with a Montecristo or stepping into a boardroom, Suarez\u2019s 6x2 double-breasted cut never pulls at the shoulder.\u201D",
+    quote: "\u201CWhether I am seated in the cedar room with a Montecristo or stepping into a boardroom, Suarez e Hijos\u2019 6x2 double-breasted cut never pulls at the shoulder.\u201D",
     location: "01 \u00B7 New York",
     garment: "6x2 Flannel \u00B7 Cigar Lounge",
   },
@@ -233,7 +233,7 @@ export const patrons = [
 export const faqItems = [
   {
     question: "Why private appointments instead of e-commerce?",
-    answer: "True bespoke tailoring cannot be automated through online size charts. Reading your shoulder pitch, posture, and natural movement in person allows Suarez to draft a one-of-one paper pattern that drapes effortlessly.",
+    answer: "True bespoke tailoring cannot be automated through online size charts. Reading your shoulder pitch, posture, and natural movement in person allows Suarez e Hijos to draft a one-of-one paper pattern that drapes effortlessly.",
   },
   {
     question: "How are your golf, dining, and cigar-lounge garments cut differently?",
@@ -241,7 +241,7 @@ export const faqItems = [
   },
   {
     question: "Which US cities do you visit for private fittings?",
-    answer: "Suarez meets clients weekly in New York and New Jersey, and conducts scheduled private office, residence, country club, and hotel suite fittings across Palm Beach, Chicago, Dallas, and Beverly Hills.",
+    answer: "Suarez e Hijos meets clients weekly in New York and New Jersey, and conducts scheduled private office, residence, country club, and hotel suite fittings across Palm Beach, Chicago, Dallas, and Beverly Hills.",
   },
   {
     question: "How long does a full bespoke commission take?",
@@ -253,7 +253,7 @@ export const faqItems = [
   },
 ];
 
-export const LOGO_URL = "https://lh3.googleusercontent.com/aida/ALJJyrD8nMBLaIb4Md4gyIMUg5z30ASKxd5kj0Q9_G5idL8Ie6dEc8lHyJLxmJwyba5UpT5fe2Ym8DHfxsTkr-v1lLWolm-lH7RRWxd99CROIhwMhSndc_e0g82DNWRMmKEuA7AiBwCkewXNXbjSfurbzzvH_f2j0LMKlNYRBpjvHEmtypW6yzVLMxa2hCEf6h1FSRxImYgKAEVXTQlSltvxZkxnBi0y-6RGwG97bZXW8ggbEEo_ywdRWGP-ew";
+export const LOGO_URL = "/images/logo-suarez.jpeg";
 
 export const CRAFT_IMG = "https://lh3.googleusercontent.com/aida/ALJJyrBqbtrYFXkpxXflp6PXN3C3pvqX2D2tosX_Ewaq0H4Ap_JqbfT_g-vNA-_qUDuKXRpez_VLL4ORquMGE2H_6b7p6picWP28K_se1zigySWoW3fRptZIUaT0exCg8I-jfs-rt5PTHEZzfWsnAC36gUxniepS26R-B3iPhI9LnClxYDMsTcHcG8ZeEKiEQj5r700a1YPgi0_HSa7kJvJc06Qt_3emFk5jiX9Z9jKn00Lv288sD_r9c5TgQ4hkbqVxTv4";
 

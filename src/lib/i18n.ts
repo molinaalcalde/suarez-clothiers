@@ -62,7 +62,7 @@ export const translations = {
       about: "About Suarez",
       help: "How May We Help You?",
       locations: "Locations",
-      copyright: "\u00A9 2027 Suarez \u00B7 Suarez Clothiers \u00B7 All Rights Reserved",
+      copyright: "\u00A9 2027 Suarez \u00B7 Suarez e Hijos \u00B7 All Rights Reserved",
     },
   },
   es: {
@@ -126,7 +126,7 @@ export const translations = {
       about: "Sobre Suarez",
       help: "\u00BFC\u00F3mo Podemos Ayudarle?",
       locations: "Ubicaciones",
-      copyright: "\u00A9 2027 Suarez \u00B7 Suarez Clothiers \u00B7 Todos los Derechos Reservados",
+      copyright: "\u00A9 2027 Suarez \u00B7 Suarez e Hijos \u00B7 Todos los Derechos Reservados",
     },
   },
 } as const;

@@ -17,7 +17,6 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Lock body scroll when mobile menu is open
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => { document.body.style.overflow = ""; };
@@ -56,7 +55,7 @@ export default function Header() {
         {/* Left: Mobile hamburger */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="lg:hidden flex items-center justify-center w-10 h-10 -ml-2"
+          className="lg:hidden flex items-center justify-center w-11 h-11 -ml-1 active:scale-95 transition-transform"
           aria-label="Toggle menu"
         >
           <span className="material-symbols-outlined text-white text-2xl">
@@ -71,35 +70,35 @@ export default function Header() {
         >
           <Image
             src={LOGO_URL}
-            alt="Suarez Bespoke Tailors Crest"
+            alt="Suarez e Hijos — Bespoke Tailors Crest"
             width={44}
             height={44}
-            className="h-12 md:h-14 w-auto object-contain invert contrast-200 brightness-150 mix-blend-screen"
+            className="h-10 md:h-12 w-auto object-contain rounded-sm"
             priority
             unoptimized
           />
         </a>
 
         {/* Right: Lang + CTA */}
-        <div className="flex items-center gap-4 md:gap-6">
+        <div className="flex items-center gap-3 md:gap-6">
           <div className="flex items-center gap-1 font-body text-[11px] leading-[14px] tracking-[1.6px] font-medium">
             <button
               onClick={() => setLang("en")}
-              className={lang === "en" ? "text-white border-b border-white pb-0.5" : "text-white/60 hover:text-white pb-0.5"}
+              className={`px-1 py-1 ${lang === "en" ? "text-white border-b border-white pb-0.5" : "text-white/60 hover:text-white pb-0.5"}`}
             >
               EN
             </button>
             <span className="text-white/40">/</span>
             <button
               onClick={() => setLang("es")}
-              className={lang === "es" ? "text-white border-b border-white pb-0.5" : "text-white/60 hover:text-white pb-0.5"}
+              className={`px-1 py-1 ${lang === "es" ? "text-white border-b border-white pb-0.5" : "text-white/60 hover:text-white pb-0.5"}`}
             >
               ES
             </button>
           </div>
           <a
             href="#commission"
-            className="hidden sm:inline-flex items-center gap-2 text-white border border-white/50 px-5 py-2.5 hover:bg-white hover:text-huntsman-obsidian transition-all duration-300"
+            className="hidden sm:inline-flex items-center gap-2 text-white border border-white/50 px-5 py-2.5 hover:bg-white hover:text-huntsman-obsidian transition-all duration-300 active:scale-95"
           >
             <span className="font-body text-[10px] leading-[14px] tracking-[2px] font-semibold uppercase">
               {t("nav.appointment")}
@@ -110,35 +109,35 @@ export default function Header() {
 
       {/* Mobile fullscreen menu */}
       <div
-        className={`lg:hidden fixed inset-0 top-16 bg-huntsman-obsidian/98 backdrop-blur-lg z-40 transition-all duration-400 ${
+        className={`lg:hidden fixed inset-0 top-16 bg-huntsman-obsidian z-40 transition-all duration-400 ${
           mobileOpen ? "opacity-100 visible" : "opacity-0 invisible pointer-events-none"
         }`}
       >
-        <nav className="flex flex-col items-center justify-center h-full gap-1 -mt-16">
+        <nav className="flex flex-col items-center justify-center h-full gap-2 -mt-16 px-8">
           {[...navItems, { id: "commission", key: "nav.appointment", href: "#commission" }].map((item, i) => (
             <a
               key={item.id}
               href={item.href}
               onClick={() => setMobileOpen(false)}
-              className={`font-display text-[28px] leading-[48px] text-white/90 hover:text-white transition-colors ${
-                item.id === "commission" ? "mt-6 text-huntsman-oxblood hover:text-white" : ""
+              className={`font-display text-[28px] leading-[52px] text-white/90 hover:text-white active:text-huntsman-gold transition-colors w-full text-center py-1 ${
+                item.id === "commission" ? "mt-6 text-huntsman-oxblood hover:text-white border-t border-white/10 pt-6" : ""
               }`}
               style={{ animationDelay: `${i * 60}ms` }}
             >
               {t(item.key)}
             </a>
           ))}
-          <div className="flex items-center gap-3 mt-10">
+          <div className="flex items-center gap-4 mt-8">
             <button
               onClick={() => setLang("en")}
-              className={`font-body text-sm tracking-widest uppercase ${lang === "en" ? "text-white border-b border-white" : "text-white/50"}`}
+              className={`font-body text-sm tracking-widest uppercase px-3 py-2 ${lang === "en" ? "text-white border-b border-white" : "text-white/50"}`}
             >
               English
             </button>
             <span className="text-white/30">|</span>
             <button
               onClick={() => setLang("es")}
-              className={`font-body text-sm tracking-widest uppercase ${lang === "es" ? "text-white border-b border-white" : "text-white/50"}`}
+              className={`font-body text-sm tracking-widest uppercase px-3 py-2 ${lang === "es" ? "text-white border-b border-white" : "text-white/50"}`}
             >
               Espa&ntilde;ol
             </button>

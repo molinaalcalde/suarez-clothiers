@@ -71,10 +71,10 @@ If you wear suits regularly for business, cigars, fine dining, or formal events,
 A bespoke full-canvas suit from Suarez represents approximately 35 hours of handwork, two in-person fittings, and cloth from mills like Loro Piana and Dormeuil. The investment is discussed during your private consultation.`,
     image: "https://lh3.googleusercontent.com/aida/ALJJyrBqbtrYFXkpxXflp6PXN3C3pvqX2D2tosX_Ewaq0H4Ap_JqbfT_g-vNA-_qUDuKXRpez_VLL4ORquMGE2H_6b7p6picWP28K_se1zigySWoW3fRptZIUaT0exCg8I-jfs-rt5PTHEZzfWsnAC36gUxniepS26R-B3iPhI9LnClxYDMsTcHcG8ZeEKiEQj5r700a1YPgi0_HSa7kJvJc06Qt_3emFk5jiX9Z9jKn00Lv288sD_r9c5TgQ4hkbqVxTv4",
     date: "2026-12-20",
-    author: "Suarez Clothiers",
+    author: "Suarez e Hijos",
     readTime: 6,
     tags: ["bespoke", "construction", "full-canvas", "tailoring"],
-    metaTitle: "Full-Canvas Construction Explained | Suarez Clothiers",
+    metaTitle: "Full-Canvas Construction Explained | Suarez e Hijos",
     metaDescription: "What is full-canvas construction and why does it matter? Learn how 35 hours of handwork creates a bespoke suit that moves with your body.",
     faqs: [
       { question: "What is full-canvas construction?", answer: "Full-canvas construction uses a floating horsehair and wool chest piece that extends the entire jacket front, hand-shaped to the wearer's body. It allows the suit to drape naturally and improve with wear." },
@@ -125,10 +125,10 @@ A cigar lounge jacket should be built for seated comfort:
 The cigar lounge rewards restraint. The goal is to look like you dress this well every day \u2014 not like you dressed up for tonight.`,
     image: "https://lh3.googleusercontent.com/aida/ALJJyrCRBLSIHMcVX3VVt6bTxAo9LdYgv7-yNHWdWAJHhl1TIsZv6mCL_9RT8qFbhGMl3DJbkZh-9bA-ytwhzUts5KV1ssUbukQNvNT1qznVi_xO4m8QY76yaytBNR1SDTeRiT1SagRM2lCVvOFtvzdiyeRh5ja2Ns4tTg1UMdv3tAQY8Cw7Fr4rRgEdBPKkVmpiKP29z87nrHFPbJfbt3CzhD1cgW_FiKKN8_lOk50nEk2rW_U1W7Dy4isAlO__BwkmIQ",
     date: "2026-12-15",
-    author: "Suarez Clothiers",
+    author: "Suarez e Hijos",
     readTime: 5,
     tags: ["cigar-lounge", "style-guide", "double-breasted", "flannel"],
-    metaTitle: "How to Dress for the Cigar Lounge | Suarez Clothiers",
+    metaTitle: "How to Dress for the Cigar Lounge | Suarez e Hijos",
     metaDescription: "A gentleman's guide to cigar lounge dressing: cloth, silhouette, and construction details for the room where impressions are sealed.",
     faqs: [
       { question: "What should I wear to a cigar lounge?", answer: "A double-breasted flannel suit in charcoal or navy, spread collar shirt without a tie, dark suede loafers, and a muted pocket square. The goal is relaxed authority." },
@@ -186,7 +186,7 @@ The honest answer: it depends on how you live. If your week is boardrooms, resta
 Many Suarez clients commission both \u2014 a Loro Piana suit for evenings and a Dormeuil for the days that demand performance. During your fitting, Suarez brings curated swatch books from both mills so you can touch, compare, and decide in person.`,
     image: "https://lh3.googleusercontent.com/aida/ALJJyrBxFCwHjW0lSSICM-A6LDu9PYqCj5utDN1fH8CpXABvQgjR-wJuTEfdNatAepmBGirCl9I0R-piih2szVEWOfWPpsYDR3svOPFc0gmjccUUMRXehZkmOnmsUf0dxP1cxghaGThjjAB96XPzM_O1IEbNycneXqaJgwKENFwzGkf1Xtc76dexR0GIrOmPFeF8rpqf5aLLZExuyu817J-xiDm6amqteSEcEBKu5hCPIkQNuomCb6GjGJWblWvCpGoI9fo",
     date: "2026-12-10",
-    author: "Suarez Clothiers",
+    author: "Suarez e Hijos",
     readTime: 7,
     tags: ["cloth", "loro-piana", "dormeuil", "mills", "fabric"],
     metaTitle: "Loro Piana vs Dormeuil: How to Choose Your Cloth | Suarez",
@@ -247,7 +247,7 @@ If you attend more than two black-tie events per year, a bespoke dinner jacket i
 A bespoke dinner jacket from Suarez is built with the same full-canvas construction as our day suits, with hand-turned grosgrain or satin edges, silk-covered buttons, and a silhouette cut specifically for how you stand and move in formal settings.`,
     image: "https://lh3.googleusercontent.com/aida/ALJJyrC9i_6ZFF8IRpno4CuH_TQim_NsbIDWRNO5_vbcwc_YRQvZqv1ZwB57FzO-awJXN482xqtEyhDOiOfq1qXGxCKF4YviQVkIXuZypsLL-hiskx1sniyfiDyfKR3gjuoYF2ZRZcxvdxFjGU6mbGst-Fh6RDe0v1_guOVjRq0FbJ5oqvufNDQFvsQRZ5HtNNMXx-r5sCeyZY2vW47N98SOtm78fkbU0cpma4b_k0pPkRBjjAYglyb5dFcfYFcYa0jL6g",
     date: "2026-12-05",
-    author: "Suarez Clothiers",
+    author: "Suarez e Hijos",
     readTime: 8,
     tags: ["black-tie", "evening-wear", "dinner-jacket", "formal"],
     metaTitle: "Black Tie Guide: What to Wear | Suarez Bespoke Clothiers",
@@ -295,7 +295,7 @@ El resultado es una chaqueta que mejora con el uso. La entretela se moldea a su 
 ## \u00BFVale la pena la inversi\u00F3n en full-canvas?
 
 Si usted usa trajes regularmente para negocios, puros, cenas o eventos formales, la construcci\u00F3n full-canvas no es un lujo: es el est\u00E1ndar m\u00EDnimo.`,
-    metaTitle: "Construcci\u00F3n Full-Canvas Explicada | Suarez Clothiers",
+    metaTitle: "Construcci\u00F3n Full-Canvas Explicada | Suarez e Hijos",
     metaDescription: "\u00BFQu\u00E9 es la construcci\u00F3n full-canvas y por qu\u00E9 importa? Descubra c\u00F3mo 35 horas de trabajo manual crean un traje que se mueve con su cuerpo.",
     tags: ["bespoke", "construcci\u00F3n", "full-canvas", "sastrer\u00EDa"],
     categoryLabel: "El Oficio",
@@ -328,7 +328,7 @@ La franela es la tela ideal. Su textura suave y acabado mate absorben la luz en 
 - **Camisa**: Cuello abierto en blanco o crudo, sin corbata
 - **Zapatos**: Mocasines de gamuza oscura o monk straps
 - **Accesorios**: Pa\u00F1uelo de bolsillo en seda tenue, reloj con correa de cuero`,
-    metaTitle: "C\u00F3mo Vestirse para el Sal\u00F3n de Puros | Suarez Clothiers",
+    metaTitle: "C\u00F3mo Vestirse para el Sal\u00F3n de Puros | Suarez e Hijos",
     metaDescription: "Gu\u00EDa del caballero para vestirse en el sal\u00F3n de puros: tela, silueta y detalles de construcci\u00F3n para la sala donde se sellan las impresiones.",
     tags: ["sal\u00F3n-de-puros", "gu\u00EDa-de-estilo", "doble-botonadura", "franela"],
     categoryLabel: "Gu\u00EDa de Estilo",
@@ -403,7 +403,7 @@ Una chaqueta de cena apropiada no es un traje oscuro. Es una prenda distinta con
 - Cintur\u00F3n en lugar de tirantes
 - Corbat\u00EDn pre-atado
 - Zapatos marrones o caf\u00E9`,
-    metaTitle: "Gu\u00EDa de Etiqueta: Qu\u00E9 Usar | Suarez Clothiers",
+    metaTitle: "Gu\u00EDa de Etiqueta: Qu\u00E9 Usar | Suarez e Hijos",
     metaDescription: "La gu\u00EDa definitiva de etiqueta: anatom\u00EDa de la chaqueta de cena, opciones de tela, accesorios y errores a evitar.",
     tags: ["etiqueta", "ropa-de-noche", "chaqueta-de-cena", "formal"],
     categoryLabel: "Gu\u00EDa de Estilo",
