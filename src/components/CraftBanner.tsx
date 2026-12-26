@@ -5,7 +5,7 @@ import { CRAFT_IMG } from "@/lib/data";
 import { useLang } from "@/lib/LangContext";
 
 export default function CraftBanner() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
 
   return (
     <section id="craft" className="relative min-h-[400px] sm:min-h-[440px] flex items-center justify-center text-center overflow-hidden bg-huntsman-obsidian">
@@ -15,9 +15,14 @@ export default function CraftBanner() {
         <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/90 uppercase">{t("craft.eyebrow")}</span>
         <h2 className="font-display text-[32px] leading-[38px] sm:text-4xl md:text-[56px] md:leading-[62px] md:tracking-[-0.5px] text-white">{t("craft.title")}</h2>
         <p className="font-body text-[14px] sm:text-[15px] leading-6 text-white/85 max-w-lg">{t("craft.description")}</p>
-        <a href="#commission" className="mt-1 px-8 py-3.5 sm:py-4 border border-white text-white hover:bg-white hover:text-huntsman-obsidian active:scale-95 transition-all">
-          <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">{t("craft.cta")}</span>
-        </a>
+        <div className="flex items-center gap-4 mt-1">
+          <a href="/the-craft" className="px-8 py-3.5 sm:py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian active:scale-95 transition-all">
+            <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">{lang === "es" ? "Descubrir El Oficio" : "Discover The Craft"}</span>
+          </a>
+          <a href="#commission" className="px-8 py-3.5 sm:py-4 border border-white text-white hover:bg-white hover:text-huntsman-obsidian active:scale-95 transition-all">
+            <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">{t("craft.cta")}</span>
+          </a>
+        </div>
       </div>
     </section>
   );

@@ -9,10 +9,10 @@ const garmentIcons = ["checkroom", "styler", "ac_unit", "local_fire_department",
 const garmentValues = ["Full Bespoke Suit", "Sport Coat & Trousers", "Overcoat or Topcoat", "Outerwear", "Evening & Velvet Dinner Jacket", "Shirts & Accessories"];
 const cityValues = ["New York / New Jersey", "Palm Beach \u00B7 Chicago \u00B7 Dallas \u00B7 LA"];
 
-export default function CommissionForm() {
+export default function CommissionForm({ defaultGarment }: { defaultGarment?: string } = {}) {
   const { t } = useLang();
   const [step, setStep] = useState(1);
-  const [selections, setSelections] = useState<Selections>({ garment: garmentValues[0], occasions: [], city: "" });
+  const [selections, setSelections] = useState<Selections>({ garment: defaultGarment || garmentValues[0], occasions: [], city: "" });
   const [formData, setFormData] = useState({ name: "", email: "", phone: "", notes: "" });
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);

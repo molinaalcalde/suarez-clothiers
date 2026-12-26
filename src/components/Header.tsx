@@ -27,8 +27,8 @@ export default function Header() {
 
   const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
   const navItems = [
-    { id: "wardrobe", key: "nav.collections", href: anchor("#wardrobe") },
-    { id: "craft", key: "nav.craft", href: anchor("#craft") },
+    { id: "wardrobe", key: "nav.collections", href: "/collections" },
+    { id: "craft", key: "nav.craft", href: "/the-craft" },
     { id: "about", key: "nav.about", href: anchor("#about") },
     { id: "locations", key: "nav.locations", href: anchor("#locations") },
     { id: "journal", key: "nav.journal", href: "/journal" },

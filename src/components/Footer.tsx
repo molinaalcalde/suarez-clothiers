@@ -41,8 +41,8 @@ export default function Footer() {
           </div>
           <div className="md:col-span-3 flex flex-col gap-1">
             <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white uppercase mb-2">{t("footer.about")}</span>
-            <a href="#wardrobe" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.arenas")}</a>
-            <a href="#craft" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.bespoke")}</a>
+            <a href="/collections" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.arenas")}</a>
+            <a href="/the-craft" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.bespoke")}</a>
             <a href="#perspectives" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.patrons")}</a>
             <a href="#commission" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.ticket")}</a>
           </div>
