@@ -94,7 +94,7 @@ This timeline applies to suits, sport coats, overcoats, and evening wear. Trouse
     { name: "Scabal", origin: "Brussels, Belgium", specialty: "Superfine merinos, silk blends, and barathea evening cloth. Belgian precision meets luxury." },
     { name: "Fox Brothers", origin: "Wellington, Somerset", specialty: "Flannels and melton since 1772. The world's most storied flannel mill — no equal for cold-weather tailoring." },
     { name: "W. Bill", origin: "Huddersfield, England", specialty: "Harris Tweed, Donegal, and heritage checks. Protected-origin hand-woven tweeds for sport coats and country wear." },
-    { name: "Dugdale Bros", origin: "Huddersfield, England", specialty: "Yorkshire flannels and covert cloths. Heavyweight English fabrics for overcoats and winter suiting." },
+    { name: "Dugdale Bros", origin: "Huddersfield, England", specialty: "Yorkshire flannels and covert cloths. Dense, heavy-weight English fabrics for overcoats and winter suiting." },
     { name: "Thomas Mason", origin: "Bergamo, Italy", specialty: "Fine shirting in broadcloth, poplin, and Oxford. The standard-bearer for Italian dress shirt fabrics." },
   ],
 

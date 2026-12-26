@@ -367,7 +367,7 @@ const translations: Record<Locale, Record<string, string>> = {
     "commission.garment.2.title": "Sobretodos y Abrigos",
     "commission.garment.2.desc": "Camel, carbón, azul medianoche. Abrigos full-canvas diseñados para climas fríos y construidos para durar décadas.",
     "commission.garment.3.label": "Estilo Informal",
-    "commission.garment.3.title": "Ropa de Exterior",
+    "commission.garment.3.title": "Prendas de Exterior",
     "commission.garment.3.desc": "Bombers de gamuza, chaquetas de campo, gabardinas. Piezas refinadas para los momentos más allá de la oficina.",
     "commission.garment.4.label": "Traje de Gala",
     "commission.garment.4.title": "Ropa Formal de Noche",
