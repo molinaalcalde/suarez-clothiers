@@ -46,11 +46,21 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
   }, []);
 
   // JSON-LD
+  const founderPerson = {
+    "@type": "Person",
+    name: "Felix Suarez",
+    jobTitle: "Master Cutter & Founder",
+  };
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: title,
-    provider: { "@type": "LocalBusiness", name: "Suarez e Hijos", address: { "@type": "PostalAddress", addressRegion: "NJ", addressCountry: "US" } },
+    provider: {
+      "@type": "LocalBusiness",
+      name: "Suarez e Hijos",
+      founder: founderPerson,
+      address: { "@type": "PostalAddress", addressRegion: "NJ", addressCountry: "US" },
+    },
     description: t?.excerpt ?? item.excerpt,
     image: item.heroImage,
     areaServed: ["New York", "New Jersey", "Palm Beach", "Chicago", "Dallas", "Beverly Hills"],
@@ -146,15 +156,15 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         <div className="max-w-3xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="font-display text-[22px] leading-7 md:text-[26px] md:leading-8 text-huntsman-obsidian">
-              {lang === "es" ? "¿Interesado en esta prenda?" : "Interested in this garment?"}
+              {lang === "es" ? "Toque la Tela. Vea la Construcción." : "Touch the Cloth. See the Construction."}
             </h3>
             <p className="font-body text-[14px] leading-6 mt-1 text-huntsman-slate">
-              {lang === "es" ? "Solicite una consulta privada sin compromiso." : "Request a private consultation with no obligation."}
+              {lang === "es" ? "Felix Suarez le presenta telas curadas de los mejores molinos del mundo — en su oficina, club o residencia." : "Felix Suarez walks you through curated cloth books from the world's finest mills — at your office, club, or residence."}
             </p>
           </div>
           <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-obsidian text-white hover:bg-huntsman-oxblood transition-all duration-300">
             <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
-              {lang === "es" ? "Solicitar Consulta" : "Request Consultation"}
+              {lang === "es" ? "Reservar Cita Privada" : "Book a Private Fitting"}
             </span>
             <span className="material-symbols-outlined text-sm">east</span>
           </a>
@@ -208,15 +218,15 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         <div className="max-w-3xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="font-display text-[22px] leading-7 md:text-[26px] md:leading-8 text-white">
-              {lang === "es" ? "Hablemos de su estilo" : "Let's discuss your style"}
+              {lang === "es" ? "Su Patrón, Archivado de por Vida" : "Your Pattern, Archived for Life"}
             </h3>
             <p className="font-body text-[14px] leading-6 mt-1 text-white/50">
-              {lang === "es" ? "Cada prenda se adapta a su vida y sus preferencias." : "Every garment is tailored to your life and preferences."}
+              {lang === "es" ? "Cada comisión comienza con 28 medidas posturales. Su patrón personal viaja con nosotros a cada ciudad." : "Every commission starts with 28 posture measurements. Your personal pattern travels with us to every city."}
             </p>
           </div>
           <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
             <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
-              {lang === "es" ? "Reservar Consulta" : "Book Consultation"}
+              {lang === "es" ? "Comenzar Su Comisión" : "Begin Your Commission"}
             </span>
             <span className="material-symbols-outlined text-sm">east</span>
           </a>

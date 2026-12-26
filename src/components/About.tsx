@@ -37,6 +37,9 @@ export default function About() {
               <p className="font-body text-[14px] sm:text-[15px] leading-[24px] sm:leading-7 text-huntsman-slate">
                 {t("about.p2")}
               </p>
+              <p className="font-body text-[14px] sm:text-[15px] leading-[24px] sm:leading-7 text-huntsman-slate">
+                {t("about.p3")}
+              </p>
             </div>
 
             {/* Stats row */}

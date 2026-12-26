@@ -147,7 +147,7 @@ An unstructured, Neapolitan-inspired shoulder that gathers the sleeve head into 
     ],
 
     tags: ["bespoke suit", "full canvas construction", "custom suit NJ", "bespoke tailor new jersey", "handmade suit NYC", "Loro Piana suit", "Dormeuil suit"],
-    metaTitle: "Bespoke Suits — Full-Canvas Handmade Suits | Suarez e Hijos",
+    metaTitle: "Bespoke Suits in New Jersey & New York — Full-Canvas Custom Suits | Suarez e Hijos",
     metaDescription: "Full-canvas bespoke suits built by hand over 35 hours. 28 posture measurements, cloth from Loro Piana and Dormeuil, and a pattern archived under your name. Suarez e Hijos — New Jersey & New York.",
 
     translations: {
@@ -377,7 +377,7 @@ Matching or contrasting waistcoat adds a layer of formality and allows the groom
     ],
 
     tags: ["wedding suit", "bespoke wedding suit", "custom tuxedo NJ", "groom suit New Jersey", "black tie tailor NYC", "dinner jacket bespoke", "wedding tailor near me"],
-    metaTitle: "Wedding & Black-Tie Suits — Bespoke Groom Tailoring | Suarez e Hijos",
+    metaTitle: "Wedding & Black-Tie Suits in New Jersey & New York — Bespoke Groom Tailoring | Suarez e Hijos",
     metaDescription: "Bespoke wedding suits and dinner jackets built by hand. Full-canvas construction, 28 posture measurements, and a pattern archived for life. Suarez e Hijos — New Jersey & New York.",
 
     translations: {
@@ -613,7 +613,7 @@ Hip-length, designed for comfort behind the wheel. A shorter silhouette with a s
     ],
 
     tags: ["bespoke overcoat", "custom topcoat NJ", "cashmere overcoat", "polo coat", "bespoke outerwear New Jersey", "winter coat tailor NYC", "melton overcoat"],
-    metaTitle: "Coats & Outerwear — Bespoke Overcoats & Topcoats | Suarez e Hijos",
+    metaTitle: "Bespoke Overcoats & Topcoats in New Jersey & New York — Custom Outerwear | Suarez e Hijos",
     metaDescription: "Bespoke overcoats and topcoats in cashmere, melton, and camel hair. Full-canvas construction engineered for Northeast winters. Suarez e Hijos — New Jersey & New York.",
 
     translations: {
@@ -845,7 +845,7 @@ High-waisted with a satin stripe down the outseam, single pleat, and a one-and-a
     ],
 
     tags: ["bespoke trousers", "custom tailored pants NJ", "worsted wool trousers", "flannel trousers", "golf trousers bespoke", "tailor trousers New Jersey", "high-waisted trousers"],
-    metaTitle: "Bespoke Trousers — Custom Tailored Pants | Suarez e Hijos",
+    metaTitle: "Bespoke Trousers in New Jersey & New York — Custom Tailored Pants | Suarez e Hijos",
     metaDescription: "Bespoke trousers individually patterned from 14 lower-body measurements. Worsted, flannel, and cotton from the world's finest mills. Suarez e Hijos — New Jersey & New York.",
 
     translations: {
@@ -1077,7 +1077,7 @@ Italian linen in white, sky, or natural. Relaxed collar, mother-of-pearl buttons
     ],
 
     tags: ["bespoke shirts", "custom dress shirt NJ", "Sea Island cotton shirt", "made to measure shirts", "bespoke shirt tailor New Jersey", "French cuff shirt bespoke", "Thomas Mason shirt"],
-    metaTitle: "Bespoke Shirts — Custom Dress Shirts | Suarez e Hijos",
+    metaTitle: "Bespoke Shirts in New Jersey & New York — Custom Dress Shirts | Suarez e Hijos",
     metaDescription: "Bespoke dress shirts in Sea Island cotton, Thomas Mason broadcloth, and Italian linen. Cut from your unique pattern. Suarez e Hijos — New Jersey & New York.",
 
     translations: {
@@ -1316,7 +1316,7 @@ Six-by-two in navy or dark green flannel. A bolder statement than the single-bre
     ],
 
     tags: ["sport coat bespoke", "casual tailoring NJ", "blazer bespoke", "Spalla Camicia jacket", "tweed sport coat", "unstructured blazer New Jersey", "cashmere sport coat"],
-    metaTitle: "Casual Tailoring — Bespoke Sport Coats & Blazers | Suarez e Hijos",
+    metaTitle: "Bespoke Sport Coats & Blazers in New Jersey & New York — Casual Tailoring | Suarez e Hijos",
     metaDescription: "Bespoke sport coats, blazers, and unstructured jackets. Spalla Camicia shoulders, cashmere, tweed, and hopsack. Suarez e Hijos — New Jersey & New York.",
 
     translations: {

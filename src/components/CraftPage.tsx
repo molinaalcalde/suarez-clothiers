@@ -12,24 +12,32 @@ import Header from "./Header";
 import CommissionForm from "./CommissionForm";
 import Footer from "./Footer";
 
-function InlineCTA({ lang, variant = "light" }: { lang: string; variant?: "light" | "dark" }) {
+function InlineCTA({ lang, variant = "light", index = 0 }: { lang: string; variant?: "light" | "dark"; index?: number }) {
   const isDark = variant === "dark";
+  const copy = index === 0
+    ? {
+        en: { heading: "See This Construction on Your Cloth", sub: "Felix Suarez walks you through every detail — in person, at a location you choose." },
+        es: { heading: "Vea Esta Construcción en Su Tela", sub: "Felix Suarez le explica cada detalle — en persona, en el lugar que usted elija." },
+      }
+    : {
+        en: { heading: "Your Pattern Starts With a Conversation", sub: "28 measurements. One private appointment. The foundation of every garment we build for you." },
+        es: { heading: "Su Patrón Comienza Con una Conversación", sub: "28 medidas. Una cita privada. La base de cada prenda que construimos para usted." },
+      };
+  const c = lang === "es" ? copy.es : copy.en;
   return (
     <div className={`py-12 md:py-16 ${isDark ? "bg-huntsman-obsidian" : "bg-huntsman-ivory border-t border-b border-huntsman-stone"}`} data-reveal="fade">
       <div className="max-w-3xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div>
           <h3 className={`font-display text-[22px] leading-7 md:text-[26px] md:leading-8 ${isDark ? "text-white" : "text-huntsman-obsidian"}`}>
-            {lang === "es" ? "¿Le gustaría saber más?" : "Want to learn more?"}
+            {c.heading}
           </h3>
           <p className={`font-body text-[14px] leading-6 mt-1 ${isDark ? "text-white/50" : "text-huntsman-slate"}`}>
-            {lang === "es"
-              ? "Solicite una consulta privada sin compromiso."
-              : "Request a private consultation with no obligation."}
+            {c.sub}
           </p>
         </div>
         <Link href="/#commission" className={`inline-flex items-center gap-2 px-8 py-4 shrink-0 transition-all duration-300 ${isDark ? "bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian" : "bg-huntsman-obsidian text-white hover:bg-huntsman-oxblood"}`}>
           <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
-            {lang === "es" ? "Solicitar Consulta" : "Request Consultation"}
+            {lang === "es" ? "Reservar Cita Privada" : "Book a Private Fitting"}
           </span>
           <span className="material-symbols-outlined text-sm">east</span>
         </Link>
@@ -60,15 +68,30 @@ export default function CraftPage() {
   }, []);
 
   // JSON-LD schemas
+  const founderPerson = {
+    "@type": "Person",
+    name: "Felix Suarez",
+    jobTitle: "Master Cutter & Founder",
+    worksFor: {
+      "@type": "LocalBusiness",
+      name: "Suarez e Hijos",
+      address: { "@type": "PostalAddress", addressRegion: "NJ", addressCountry: "US" },
+      areaServed: ["New Jersey", "New York", "Palm Beach", "Chicago", "Dallas", "Beverly Hills"],
+    },
+  };
+
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: data.metaTitle,
     description: data.metaDescription,
+    author: founderPerson,
     provider: {
       "@type": "LocalBusiness",
       name: "Suarez e Hijos",
+      founder: founderPerson,
       address: { "@type": "PostalAddress", addressRegion: "NJ", addressCountry: "US" },
+      areaServed: ["New Jersey", "New York", "Palm Beach", "Chicago", "Dallas", "Beverly Hills"],
     },
   };
 
@@ -163,7 +186,7 @@ export default function CraftPage() {
       </section>
 
       {/* ═══════ INLINE CTA 1 ═══════ */}
-      <InlineCTA lang={lang} variant="light" />
+      <InlineCTA lang={lang} variant="light" index={0} />
 
       {/* ═══════ FULL-BLEED IMAGE BREAK + QUOTE ═══════ */}
       <section className="relative h-[50vh] md:h-[60vh] overflow-hidden">
@@ -212,7 +235,7 @@ export default function CraftPage() {
       </section>
 
       {/* ═══════ INLINE CTA 2 ═══════ */}
-      <InlineCTA lang={lang} variant="dark" />
+      <InlineCTA lang={lang} variant="dark" index={1} />
 
       {/* ═══════ VIDEO PLACEHOLDER ═══════ */}
       <section className="bg-huntsman-obsidian py-20 md:py-28" data-reveal="fade">
