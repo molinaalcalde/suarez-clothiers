@@ -9,7 +9,34 @@ import { craftData, craftDataEs } from "@/data/craftSections";
 import { renderMarkdown } from "@/lib/markdown";
 import { useScrollReveal } from "@/lib/useScrollReveal";
 import Header from "./Header";
+import CommissionForm from "./CommissionForm";
 import Footer from "./Footer";
+
+function InlineCTA({ lang, variant = "light" }: { lang: string; variant?: "light" | "dark" }) {
+  const isDark = variant === "dark";
+  return (
+    <div className={`py-12 md:py-16 ${isDark ? "bg-huntsman-obsidian" : "bg-huntsman-ivory border-t border-b border-huntsman-stone"}`} data-reveal="fade">
+      <div className="max-w-3xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div>
+          <h3 className={`font-display text-[22px] leading-7 md:text-[26px] md:leading-8 ${isDark ? "text-white" : "text-huntsman-obsidian"}`}>
+            {lang === "es" ? "¿Le gustaría saber más?" : "Want to learn more?"}
+          </h3>
+          <p className={`font-body text-[14px] leading-6 mt-1 ${isDark ? "text-white/50" : "text-huntsman-slate"}`}>
+            {lang === "es"
+              ? "Solicite una consulta privada sin compromiso."
+              : "Request a private consultation with no obligation."}
+          </p>
+        </div>
+        <Link href="/#commission" className={`inline-flex items-center gap-2 px-8 py-4 shrink-0 transition-all duration-300 ${isDark ? "bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian" : "bg-huntsman-obsidian text-white hover:bg-huntsman-oxblood"}`}>
+          <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
+            {lang === "es" ? "Solicitar Consulta" : "Request Consultation"}
+          </span>
+          <span className="material-symbols-outlined text-sm">east</span>
+        </Link>
+      </div>
+    </div>
+  );
+}
 
 export default function CraftPage() {
   const { lang } = useLang();
@@ -95,13 +122,13 @@ export default function CraftPage() {
           <p className="font-body text-[16px] leading-7 text-white/60 max-w-xl mt-6" data-reveal data-reveal-delay="400">
             {data.heroSubtitle}
           </p>
-          <div className="flex items-center gap-6 mt-8" data-reveal data-reveal-delay="500">
-            <Link href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 mt-8" data-reveal data-reveal-delay="500">
+            <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
               <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
-                {lang === "es" ? "Iniciar Comisión" : "Begin Commission"}
+                {lang === "es" ? "Reservar Consulta" : "Book a Consultation"}
               </span>
               <span className="material-symbols-outlined text-sm">east</span>
-            </Link>
+            </a>
             <a href="#full-canvas" className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/50 uppercase hover:text-white transition-colors">
               {lang === "es" ? "Descubrir más" : "Discover more"} ↓
             </a>
@@ -109,25 +136,19 @@ export default function CraftPage() {
         </div>
       </section>
 
-      {/* ═══════ SECTION 1: FULL-CANVAS — Split layout: image left, text right ═══════ */}
+      {/* ═══════ SECTION 1: FULL-CANVAS — Split layout ═══════ */}
       <section id="full-canvas" className="py-20 md:py-32">
         <div className="max-w-[1360px] mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
-            {/* Image side */}
             <div className="relative" data-reveal="slide-left">
               <div className="aspect-[4/5] relative overflow-hidden">
                 <Image src={CRAFT_IMG} alt="Full-canvas bespoke construction detail" fill className="object-cover" sizes="50vw" />
               </div>
-              {/* Floating badge */}
               <div className="absolute -bottom-6 -right-4 md:right-8 bg-huntsman-obsidian text-white p-5 md:p-6 max-w-[200px]">
                 <span className="font-display text-[36px] leading-none text-huntsman-oxblood">100%</span>
-                <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase block mt-1">
-                  {lang === "es" ? "Full-Canvas" : "Full-Canvas"}
-                </span>
+                <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase block mt-1">Full-Canvas</span>
               </div>
             </div>
-
-            {/* Text side */}
             <div data-reveal="slide-right" data-reveal-delay="200">
               <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-2">
                 {data.sections[0].eyebrow}
@@ -141,12 +162,15 @@ export default function CraftPage() {
         </div>
       </section>
 
+      {/* ═══════ INLINE CTA 1 ═══════ */}
+      <InlineCTA lang={lang} variant="light" />
+
       {/* ═══════ FULL-BLEED IMAGE BREAK + QUOTE ═══════ */}
-      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden" data-reveal="scale">
+      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden">
         <Image src={CRAFT_IMG} alt="Bespoke tailoring atelier" fill className="object-cover object-center" sizes="100vw" />
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 flex items-center justify-center h-full">
-          <div className="text-center px-4" data-reveal data-reveal-delay="200">
+          <div className="text-center px-4" data-reveal data-reveal-delay="100">
             <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-white/60 uppercase block mb-3">
               {lang === "es" ? "Filosofía" : "Philosophy"}
             </span>
@@ -159,11 +183,10 @@ export default function CraftPage() {
         </div>
       </section>
 
-      {/* ═══════ SECTION 2: 28 MEASUREMENTS — Reversed split: text left, image right ═══════ */}
+      {/* ═══════ SECTION 2: 28 MEASUREMENTS — Reversed split ═══════ */}
       <section id="28-measurements" className="py-20 md:py-32 bg-huntsman-ivory">
         <div className="max-w-[1360px] mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
-            {/* Text side */}
             <div data-reveal="slide-left">
               <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-2">
                 {data.sections[1].eyebrow}
@@ -173,13 +196,10 @@ export default function CraftPage() {
               </h2>
               <article dangerouslySetInnerHTML={{ __html: sectionHtmls[1] }} />
             </div>
-
-            {/* Image side — sticky */}
             <div className="relative lg:sticky lg:top-24" data-reveal="slide-right" data-reveal-delay="200">
               <div className="aspect-[3/4] relative overflow-hidden">
                 <Image src={CRAFT_IMG} alt="28 posture measurements being taken" fill className="object-cover object-top" sizes="50vw" />
               </div>
-              {/* Floating badge */}
               <div className="absolute -bottom-6 -left-4 md:left-8 bg-huntsman-obsidian text-white p-5 md:p-6 max-w-[200px]">
                 <span className="font-display text-[36px] leading-none text-huntsman-oxblood">28</span>
                 <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase block mt-1">
@@ -190,6 +210,9 @@ export default function CraftPage() {
           </div>
         </div>
       </section>
+
+      {/* ═══════ INLINE CTA 2 ═══════ */}
+      <InlineCTA lang={lang} variant="dark" />
 
       {/* ═══════ VIDEO PLACEHOLDER ═══════ */}
       <section className="bg-huntsman-obsidian py-20 md:py-28" data-reveal="fade">
@@ -213,16 +236,14 @@ export default function CraftPage() {
         </div>
       </section>
 
-      {/* ═══════ SECTION 3: HAND TECHNIQUES — Split layout: image left, text right ═══════ */}
+      {/* ═══════ SECTION 3: HAND TECHNIQUES — Split layout ═══════ */}
       <section id="hand-techniques" className="py-20 md:py-32">
         <div className="max-w-[1360px] mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
-            {/* Image side */}
             <div className="relative" data-reveal="slide-left">
               <div className="aspect-[4/5] relative overflow-hidden">
                 <Image src={CRAFT_IMG} alt="Hand pad stitching on bespoke lapel" fill className="object-cover" sizes="50vw" />
               </div>
-              {/* Floating badge */}
               <div className="absolute -bottom-6 -right-4 md:right-8 bg-huntsman-obsidian text-white p-5 md:p-6 max-w-[200px]">
                 <span className="font-display text-[36px] leading-none text-huntsman-oxblood">15</span>
                 <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase block mt-1">
@@ -230,8 +251,6 @@ export default function CraftPage() {
                 </span>
               </div>
             </div>
-
-            {/* Text side */}
             <div data-reveal="slide-right" data-reveal-delay="200">
               <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-2">
                 {data.sections[2].eyebrow}
@@ -246,11 +265,11 @@ export default function CraftPage() {
       </section>
 
       {/* ═══════ FULL-BLEED IMAGE BREAK + PURITY STATEMENT ═══════ */}
-      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden" data-reveal="scale">
+      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden">
         <Image src={CRAFT_IMG} alt="Suarez e Hijos atelier craftsmanship" fill className="object-cover object-center" sizes="100vw" />
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 flex items-center justify-center h-full">
-          <div className="text-center px-4 max-w-3xl" data-reveal data-reveal-delay="200">
+          <div className="text-center px-4 max-w-3xl" data-reveal data-reveal-delay="100">
             <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-4">
               {lang === "es" ? "Declaración de Pureza" : "Purity Statement"}
             </span>
@@ -297,20 +316,26 @@ export default function CraftPage() {
               },
             ].map((step, i) => (
               <div key={i} className="relative" data-reveal data-reveal-delay={i * 200}>
-                {/* Step number */}
                 <div className="flex items-center gap-4 mb-6">
                   <span className="w-14 h-14 rounded-full border-2 border-huntsman-oxblood text-huntsman-oxblood flex items-center justify-center font-display text-[24px]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  {i < 2 && (
-                    <div className="hidden md:block flex-1 h-px bg-huntsman-stone" />
-                  )}
+                  {i < 2 && <div className="hidden md:block flex-1 h-px bg-huntsman-stone" />}
                 </div>
                 <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-oxblood uppercase block mb-2">{step.week}</span>
                 <h3 className="font-display text-[22px] leading-7 text-huntsman-obsidian mb-3">{step.title}</h3>
                 <p className="font-body text-[14px] leading-6 text-huntsman-slate">{step.desc}</p>
               </div>
             ))}
+          </div>
+          {/* CTA after timeline */}
+          <div className="text-center mt-16" data-reveal>
+            <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-huntsman-obsidian transition-all duration-300">
+              <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
+                {lang === "es" ? "Comenzar Su Viaje" : "Start Your Journey"}
+              </span>
+              <span className="material-symbols-outlined text-sm">east</span>
+            </a>
           </div>
         </div>
       </section>
@@ -341,6 +366,11 @@ export default function CraftPage() {
         </div>
       </section>
 
+      {/* ═══════ COMMISSION FORM ═══════ */}
+      <div id="commission">
+        <CommissionForm />
+      </div>
+
       {/* ═══════ FAQs ═══════ */}
       <section className="py-20 md:py-28 border-t border-huntsman-stone">
         <div className="max-w-3xl mx-auto px-4 md:px-8">
@@ -361,7 +391,7 @@ export default function CraftPage() {
         </div>
       </section>
 
-      {/* ═══════ CTA ═══════ */}
+      {/* ═══════ FINAL CTA ═══════ */}
       <section className="bg-huntsman-obsidian py-20 md:py-28">
         <div className="max-w-3xl mx-auto px-4 md:px-8 text-center">
           <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-3" data-reveal>
@@ -375,12 +405,12 @@ export default function CraftPage() {
               ? "28 medidas posturales, telas de Loro Piana y Dormeuil, y un patrón archivado bajo su nombre."
               : "28 posture measurements, cloth from Loro Piana and Dormeuil, and a pattern archived under your name."}
           </p>
-          <Link href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300" data-reveal data-reveal-delay="300">
+          <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300" data-reveal data-reveal-delay="300">
             <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
-              {lang === "es" ? "Iniciar Comisión" : "Begin Commission"}
+              {lang === "es" ? "Reservar Consulta Gratuita" : "Book Free Consultation"}
             </span>
             <span className="material-symbols-outlined text-sm">east</span>
-          </Link>
+          </a>
         </div>
       </section>
 

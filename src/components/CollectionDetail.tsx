@@ -141,8 +141,28 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         </section>
       )}
 
+      {/* ═══════ INLINE CTA 1 — after construction ═══════ */}
+      <div className="py-12 md:py-16 bg-huntsman-ivory border-t border-b border-huntsman-stone" data-reveal="fade">
+        <div className="max-w-3xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 className="font-display text-[22px] leading-7 md:text-[26px] md:leading-8 text-huntsman-obsidian">
+              {lang === "es" ? "¿Interesado en esta prenda?" : "Interested in this garment?"}
+            </h3>
+            <p className="font-body text-[14px] leading-6 mt-1 text-huntsman-slate">
+              {lang === "es" ? "Solicite una consulta privada sin compromiso." : "Request a private consultation with no obligation."}
+            </p>
+          </div>
+          <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-obsidian text-white hover:bg-huntsman-oxblood transition-all duration-300">
+            <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
+              {lang === "es" ? "Solicitar Consulta" : "Request Consultation"}
+            </span>
+            <span className="material-symbols-outlined text-sm">east</span>
+          </a>
+        </div>
+      </div>
+
       {/* ═══════ FULL-BLEED IMAGE BREAK ═══════ */}
-      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden" data-reveal="scale">
+      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden">
         <Image src={item.heroImage} alt={`${title} detail`} fill className="object-cover object-center" sizes="100vw" />
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 flex items-center justify-center h-full">
@@ -182,6 +202,26 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
           </div>
         </section>
       )}
+
+      {/* ═══════ INLINE CTA 2 — after styles ═══════ */}
+      <div className="py-12 md:py-16 bg-huntsman-obsidian" data-reveal="fade">
+        <div className="max-w-3xl mx-auto px-4 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 className="font-display text-[22px] leading-7 md:text-[26px] md:leading-8 text-white">
+              {lang === "es" ? "Hablemos de su estilo" : "Let's discuss your style"}
+            </h3>
+            <p className="font-body text-[14px] leading-6 mt-1 text-white/50">
+              {lang === "es" ? "Cada prenda se adapta a su vida y sus preferencias." : "Every garment is tailored to your life and preferences."}
+            </p>
+          </div>
+          <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
+            <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
+              {lang === "es" ? "Reservar Consulta" : "Book Consultation"}
+            </span>
+            <span className="material-symbols-outlined text-sm">east</span>
+          </a>
+        </div>
+      </div>
 
       {/* ═══════ VIDEO PLACEHOLDER ═══════ */}
       <section className="bg-huntsman-obsidian py-20 md:py-28" data-reveal="fade">
@@ -289,6 +329,15 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
                   <p className="font-body text-[14px] leading-6 text-huntsman-slate">{step.description}</p>
                 </div>
               ))}
+            </div>
+            {/* CTA after process timeline */}
+            <div className="text-center mt-16" data-reveal>
+              <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-huntsman-obsidian transition-all duration-300">
+                <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
+                  {lang === "es" ? "Comenzar Su Comisión" : "Start Your Commission"}
+                </span>
+                <span className="material-symbols-outlined text-sm">east</span>
+              </a>
             </div>
           </div>
         </section>

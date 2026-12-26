@@ -24,7 +24,7 @@ export function useScrollReveal() {
           }
         });
       },
-      { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+      { threshold: 0.1, rootMargin: "0px 0px -100px 0px" }
     );
 
     children.forEach((child) => observer.observe(child));
