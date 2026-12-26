@@ -6,6 +6,7 @@ import Link from "next/link";
 import { type CollectionItem, collectionItems } from "@/data/collectionItems";
 import { useLang } from "@/lib/LangContext";
 import { renderMarkdown } from "@/lib/markdown";
+import { useScrollReveal } from "@/lib/useScrollReveal";
 import Header from "./Header";
 import CommissionForm from "./CommissionForm";
 import Footer from "./Footer";
@@ -13,6 +14,7 @@ import Footer from "./Footer";
 export default function CollectionDetail({ item }: { item: CollectionItem }) {
   const { lang } = useLang();
   const [progress, setProgress] = useState(0);
+  const revealRef = useScrollReveal();
 
   const t = useMemo(() => {
     if (lang === "es" && item.translations?.es) return item.translations.es;
@@ -43,38 +45,29 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // JSON-LD: Service + FAQPage
+  // JSON-LD
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: title,
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Suarez e Hijos",
-      address: { "@type": "PostalAddress", addressRegion: "NJ", addressCountry: "US" },
-    },
+    provider: { "@type": "LocalBusiness", name: "Suarez e Hijos", address: { "@type": "PostalAddress", addressRegion: "NJ", addressCountry: "US" } },
     description: t?.excerpt ?? item.excerpt,
     image: item.heroImage,
     areaServed: ["New York", "New Jersey", "Palm Beach", "Chicago", "Dallas", "Beverly Hills"],
     serviceType: "Bespoke Tailoring",
   };
-
   const faqJsonLd = faqs.length > 0 ? {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: f.answer },
-    })),
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
   } : null;
 
   return (
-    <>
+    <div ref={revealRef}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
       {faqJsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />}
 
-      {/* Reading progress bar */}
+      {/* Reading progress */}
       <div className="fixed top-0 left-0 right-0 z-[60] h-[3px] bg-transparent">
         <div className="h-full bg-huntsman-oxblood transition-[width] duration-100" style={{ width: `${progress}%` }} />
       </div>
@@ -83,123 +76,153 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         <Header />
       </div>
 
-      {/* Hero */}
-      <section className="relative min-h-[50vh] md:min-h-[60vh] flex items-end overflow-hidden bg-huntsman-obsidian">
-        <Image src={item.heroImage} alt={item.heroAlt} fill className="object-cover" sizes="100vw" priority />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20" />
-        <div className="relative z-10 max-w-3xl mx-auto px-4 md:px-8 pb-12 pt-32 w-full">
-          <div className="flex items-center gap-3 mb-4">
-            <Link href="/collections" className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/60 uppercase hover:text-white">
+      {/* ═══════ HERO — Full-screen immersive ═══════ */}
+      <section className="relative min-h-[70vh] md:min-h-[85vh] flex items-end overflow-hidden bg-huntsman-obsidian">
+        <Image src={item.heroImage} alt={item.heroAlt} fill className="object-cover parallax-zoom" sizes="100vw" priority />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+        <div className="relative z-10 max-w-[1360px] mx-auto px-4 md:px-8 pb-16 md:pb-24 pt-32 w-full">
+          <div className="flex items-center gap-3 mb-5" data-reveal data-reveal-delay="100">
+            <Link href="/collections" className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/50 uppercase hover:text-white transition-colors">
               {lang === "es" ? "Colecciones" : "Collections"}
             </Link>
-            <span className="text-white/30">/</span>
-            <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-oxblood uppercase">
-              {title}
-            </span>
+            <span className="text-white/20">/</span>
+            <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-oxblood uppercase">{title}</span>
           </div>
-          <h1 className="font-display text-[32px] leading-9 md:text-[48px] md:leading-[54px] md:tracking-[-0.4px] text-white mb-4">
+          <h1 className="font-display text-[40px] leading-[44px] md:text-[64px] md:leading-[68px] lg:text-[72px] lg:leading-[76px] md:tracking-[-1px] text-white max-w-3xl" data-reveal data-reveal-delay="200">
             {title}
           </h1>
-          <p className="font-body text-[15px] leading-7 text-white/70 max-w-2xl">
+          <p className="font-body text-[16px] leading-7 text-white/60 max-w-xl mt-6" data-reveal data-reveal-delay="400">
             {t?.excerpt ?? item.excerpt}
           </p>
+          <div className="flex items-center gap-6 mt-8" data-reveal data-reveal-delay="500">
+            <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
+              <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
+                {lang === "es" ? "Iniciar Comisión" : "Begin Commission"}
+              </span>
+              <span className="material-symbols-outlined text-sm">east</span>
+            </a>
+            <a href="#the-craft" className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/50 uppercase hover:text-white transition-colors">
+              {lang === "es" ? "Descubrir más" : "Discover more"} ↓
+            </a>
+          </div>
         </div>
       </section>
 
-      {/* Construction: How It's Made */}
+      {/* ═══════ CONSTRUCTION — Split layout: image left, text right ═══════ */}
       {constructionContent && (
-        <section className="max-w-3xl mx-auto px-4 md:px-8 py-12 md:py-16">
-          <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-6">
-            {lang === "es" ? "Cómo Se Construye" : "How It's Made"}
-          </span>
-          <article dangerouslySetInnerHTML={{ __html: constructionHtml }} />
-        </section>
-      )}
+        <section id="the-craft" className="py-20 md:py-32">
+          <div className="max-w-[1360px] mx-auto px-4 md:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+              {/* Image side */}
+              <div className="relative" data-reveal="slide-left">
+                <div className="aspect-[4/5] relative overflow-hidden">
+                  <Image src={item.heroImage} alt={`${title} construction detail`} fill className="object-cover" sizes="50vw" />
+                </div>
+                {/* Floating badge */}
+                <div className="absolute -bottom-6 -right-4 md:right-8 bg-huntsman-obsidian text-white p-5 md:p-6 max-w-[200px]">
+                  <span className="font-display text-[36px] leading-none text-huntsman-oxblood">35</span>
+                  <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase block mt-1">
+                    {lang === "es" ? "Horas a mano" : "Hours by hand"}
+                  </span>
+                </div>
+              </div>
 
-      {/* Styles & Silhouettes */}
-      {stylesContent && (
-        <section className="bg-huntsman-ivory border-t border-b border-huntsman-stone">
-          <div className="max-w-3xl mx-auto px-4 md:px-8 py-12 md:py-16">
-            <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-6">
-              {lang === "es" ? "Siluetas y Estilos" : "Silhouettes & Styles"}
-            </span>
-            <article dangerouslySetInnerHTML={{ __html: stylesHtml }} />
-          </div>
-        </section>
-      )}
-
-      {/* Fabric Table */}
-      {fabricTable.length > 0 && (
-        <section className="max-w-[1360px] mx-auto px-4 md:px-8 py-12 md:py-16">
-          <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-6">
-            {lang === "es" ? "Telas Disponibles" : "Available Cloths"}
-          </span>
-          <div className="overflow-x-auto">
-            <table className="w-full border border-huntsman-stone">
-              <thead className="bg-huntsman-ivory">
-                <tr>
-                  <th className="px-4 py-3 text-left font-body text-[11px] tracking-[2px] font-semibold uppercase text-huntsman-slate">{lang === "es" ? "Molino" : "Mill"}</th>
-                  <th className="px-4 py-3 text-left font-body text-[11px] tracking-[2px] font-semibold uppercase text-huntsman-slate">{lang === "es" ? "Peso" : "Weight"}</th>
-                  <th className="px-4 py-3 text-left font-body text-[11px] tracking-[2px] font-semibold uppercase text-huntsman-slate">{lang === "es" ? "Carácter" : "Character"}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {fabricTable.map((row, i) => (
-                  <tr key={i}>
-                    <td className="px-4 py-3 font-body text-[14px] text-huntsman-obsidian border-t border-huntsman-stone font-medium">{row.mill}</td>
-                    <td className="px-4 py-3 font-body text-[14px] text-huntsman-obsidian border-t border-huntsman-stone">{row.weight}</td>
-                    <td className="px-4 py-3 font-body text-[14px] text-huntsman-slate border-t border-huntsman-stone">{row.character}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      )}
-
-      {/* Occasions */}
-      {occasions.length > 0 && (
-        <section className="bg-huntsman-obsidian py-12 md:py-16">
-          <div className="max-w-3xl mx-auto px-4 md:px-8">
-            <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-6">
-              {lang === "es" ? "Ocasiones" : "Occasions"}
-            </span>
-            <div className="flex flex-col gap-6">
-              {occasions.map((occ, i) => {
-                const [bold, ...rest] = occ.split(" — ");
-                return (
-                  <div key={i} className="border-l-2 border-huntsman-oxblood/40 pl-5">
-                    <span className="font-display text-lg leading-6 text-white block mb-1">{bold}</span>
-                    {rest.length > 0 && <p className="font-body text-[14px] leading-6 text-white/50">{rest.join(" — ")}</p>}
-                  </div>
-                );
-              })}
+              {/* Text side */}
+              <div data-reveal="slide-right" data-reveal-delay="200">
+                <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-4">
+                  {lang === "es" ? "Cómo Se Construye" : "How It's Made"}
+                </span>
+                <div className="prose-collection">
+                  <article dangerouslySetInnerHTML={{ __html: constructionHtml }} />
+                </div>
+              </div>
             </div>
           </div>
         </section>
       )}
 
-      {/* Process Timeline */}
-      {processSteps.length > 0 && (
-        <section className="border-t border-huntsman-stone py-12 md:py-16">
-          <div className="max-w-3xl mx-auto px-4 md:px-8">
-            <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-8">
-              {lang === "es" ? "El Proceso" : "The Process"}
+      {/* ═══════ FULL-BLEED IMAGE BREAK ═══════ */}
+      <section className="relative h-[50vh] md:h-[60vh] overflow-hidden" data-reveal="scale">
+        <Image src={item.heroImage} alt={`${title} detail`} fill className="object-cover object-center" sizes="100vw" />
+        <div className="absolute inset-0 bg-black/40" />
+        <div className="relative z-10 flex items-center justify-center h-full">
+          <div className="text-center px-4" data-reveal data-reveal-delay="200">
+            <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-white/60 uppercase block mb-3">
+              {lang === "es" ? "Construcción Full-Canvas" : "Full-Canvas Construction"}
             </span>
-            <div className="flex flex-col gap-10">
-              {processSteps.map((step, i) => (
-                <div key={i} className="grid grid-cols-[auto_1fr] gap-6 items-start">
-                  <div className="flex flex-col items-center gap-2">
-                    <span className="w-10 h-10 rounded-full bg-huntsman-oxblood text-white flex items-center justify-center font-body text-[12px] font-semibold tracking-wider">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    {i < processSteps.length - 1 && <div className="w-px h-full bg-huntsman-stone min-h-[40px]" />}
-                  </div>
-                  <div>
-                    <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-slate uppercase block mb-1">{step.week}</span>
-                    <h3 className="font-display text-xl leading-6 text-huntsman-obsidian mb-2">{step.title}</h3>
-                    <p className="font-body text-[14px] leading-6 text-huntsman-slate">{step.description}</p>
-                  </div>
+            <p className="font-display text-[28px] leading-8 md:text-[40px] md:leading-[46px] text-white max-w-2xl italic">
+              {lang === "es"
+                ? '"Sin semi-medida. Sin confección. Sin excepciones."'
+                : '"No made-to-measure. No off-the-rack. No exceptions."'}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══════ STYLES — Reversed split: text left, image right ═══════ */}
+      {stylesContent && (
+        <section className="py-20 md:py-32 bg-huntsman-ivory">
+          <div className="max-w-[1360px] mx-auto px-4 md:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+              {/* Text side */}
+              <div data-reveal="slide-left">
+                <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-4">
+                  {lang === "es" ? "Siluetas y Estilos" : "Silhouettes & Styles"}
+                </span>
+                <article dangerouslySetInnerHTML={{ __html: stylesHtml }} />
+              </div>
+
+              {/* Image side */}
+              <div className="relative lg:sticky lg:top-24" data-reveal="slide-right" data-reveal-delay="200">
+                <div className="aspect-[3/4] relative overflow-hidden">
+                  <Image src={item.heroImage} alt={`${title} styles`} fill className="object-cover object-top" sizes="50vw" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ═══════ VIDEO PLACEHOLDER ═══════ */}
+      <section className="bg-huntsman-obsidian py-20 md:py-28" data-reveal="fade">
+        <div className="max-w-4xl mx-auto px-4 md:px-8 text-center">
+          <div className="aspect-video relative overflow-hidden border border-white/10 group cursor-pointer">
+            <Image src={item.heroImage} alt={`${title} process video`} fill className="object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-500" sizes="100vw" />
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="w-20 h-20 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center group-hover:bg-huntsman-oxblood group-hover:border-huntsman-oxblood transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl text-white ml-1">play_arrow</span>
+              </div>
+            </div>
+            <div className="absolute bottom-6 left-6 right-6 text-left">
+              <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-white/60 uppercase">
+                {lang === "es" ? "Próximamente" : "Coming Soon"}
+              </span>
+              <p className="font-body text-[14px] leading-5 text-white/40 mt-1">
+                {lang === "es" ? "El proceso de construcción a mano" : "The hand-construction process"}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══════ FABRIC TABLE — Elegant cards ═══════ */}
+      {fabricTable.length > 0 && (
+        <section className="py-20 md:py-32">
+          <div className="max-w-[1360px] mx-auto px-4 md:px-8">
+            <div className="max-w-xl mb-12" data-reveal>
+              <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-3">
+                {lang === "es" ? "Telas Disponibles" : "Available Cloths"}
+              </span>
+              <h2 className="font-display text-[32px] leading-9 md:text-[40px] md:leading-[46px] text-huntsman-obsidian">
+                {lang === "es" ? "Los Mejores Molinos del Mundo" : "The World's Finest Mills"}
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {fabricTable.map((row, i) => (
+                <div key={i} className="border border-huntsman-stone p-6 md:p-8 flex flex-col gap-3 hover:border-huntsman-oxblood transition-colors duration-300" data-reveal data-reveal-delay={i * 100}>
+                  <span className="font-display text-xl leading-6 text-huntsman-obsidian">{row.mill}</span>
+                  <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-oxblood uppercase">{row.weight}</span>
+                  <p className="font-body text-[13px] leading-5 text-huntsman-slate">{row.character}</p>
                 </div>
               ))}
             </div>
@@ -207,23 +230,87 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         </section>
       )}
 
-      {/* Testimonials */}
-      {testimonials.length > 0 && (
-        <section className="bg-huntsman-ivory border-t border-huntsman-stone py-12 md:py-16">
+      {/* ═══════ OCCASIONS — Horizontal scroll cards ═══════ */}
+      {occasions.length > 0 && (
+        <section className="bg-huntsman-obsidian py-20 md:py-28 overflow-hidden">
           <div className="max-w-[1360px] mx-auto px-4 md:px-8">
-            <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-8">
+            <div className="max-w-xl mb-10" data-reveal>
+              <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-3">
+                {lang === "es" ? "Ocasiones" : "Occasions"}
+              </span>
+              <h2 className="font-display text-[32px] leading-9 md:text-[40px] md:leading-[46px] text-white">
+                {lang === "es" ? "Dónde Usarlo" : "Where to Wear It"}
+              </h2>
+            </div>
+          </div>
+          <div className="flex gap-4 overflow-x-auto scrollbar-hide px-4 md:px-8 pb-4 snap-x snap-mandatory">
+            {occasions.map((occ, i) => {
+              const [bold, ...rest] = occ.split(" — ");
+              return (
+                <div key={i} className="min-w-[280px] md:min-w-[340px] snap-start bg-white/[0.04] border border-white/10 p-6 md:p-8 flex flex-col gap-3 shrink-0" data-reveal data-reveal-delay={i * 100}>
+                  <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-display text-xl leading-6 text-white">{bold}</span>
+                  {rest.length > 0 && <p className="font-body text-[13px] leading-5 text-white/40">{rest.join(" — ")}</p>}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* ═══════ PROCESS — Visual timeline ═══════ */}
+      {processSteps.length > 0 && (
+        <section className="py-20 md:py-32">
+          <div className="max-w-[1360px] mx-auto px-4 md:px-8">
+            <div className="max-w-xl mb-16" data-reveal>
+              <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-3">
+                {lang === "es" ? "El Proceso" : "The Process"}
+              </span>
+              <h2 className="font-display text-[32px] leading-9 md:text-[40px] md:leading-[46px] text-huntsman-obsidian">
+                {lang === "es" ? "Del Patrón a la Prenda" : "From Pattern to Garment"}
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+              {processSteps.map((step, i) => (
+                <div key={i} className="relative" data-reveal data-reveal-delay={i * 200}>
+                  {/* Step number */}
+                  <div className="flex items-center gap-4 mb-6">
+                    <span className="w-14 h-14 rounded-full border-2 border-huntsman-oxblood text-huntsman-oxblood flex items-center justify-center font-display text-[24px]">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    {i < processSteps.length - 1 && (
+                      <div className="hidden md:block flex-1 h-px bg-huntsman-stone" />
+                    )}
+                  </div>
+                  <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-oxblood uppercase block mb-2">{step.week}</span>
+                  <h3 className="font-display text-[22px] leading-7 text-huntsman-obsidian mb-3">{step.title}</h3>
+                  <p className="font-body text-[14px] leading-6 text-huntsman-slate">{step.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ═══════ TESTIMONIALS — Large quotes ═══════ */}
+      {testimonials.length > 0 && (
+        <section className="bg-huntsman-ivory py-20 md:py-28 border-t border-huntsman-stone">
+          <div className="max-w-[1360px] mx-auto px-4 md:px-8">
+            <span className="font-body text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-12" data-reveal>
               {lang === "es" ? "Opiniones de Clientes" : "Client Testimonials"}
             </span>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
               {testimonials.map((test, i) => (
-                <div key={i} className="bg-white p-6 md:p-8 flex flex-col gap-4 border border-huntsman-stone">
-                  <span className="material-symbols-outlined text-2xl text-huntsman-oxblood/30">format_quote</span>
-                  <p className="font-body text-[15px] leading-7 text-huntsman-obsidian italic">&ldquo;{test.quote}&rdquo;</p>
-                  <div className="mt-auto pt-4 border-t border-huntsman-stone">
-                    <span className="font-body text-[13px] leading-5 font-medium text-huntsman-obsidian block">{test.name}</span>
-                    <span className="font-body text-[12px] leading-4 text-huntsman-slate block mt-0.5">{test.role}</span>
+                <div key={i} className="flex flex-col gap-6" data-reveal data-reveal-delay={i * 150}>
+                  <span className="font-display text-[48px] leading-none text-huntsman-oxblood/20">&ldquo;</span>
+                  <p className="font-body text-[16px] leading-7 text-huntsman-obsidian -mt-8">{test.quote}</p>
+                  <div className="mt-auto pt-6 border-t border-huntsman-stone">
+                    <span className="font-body text-[14px] leading-5 font-medium text-huntsman-obsidian block">{test.name}</span>
+                    <span className="font-body text-[12px] leading-4 text-huntsman-slate block mt-1">{test.role}</span>
                     <div className="flex items-center gap-2 mt-2">
-                      <span className="material-symbols-outlined text-xs text-huntsman-slate">location_on</span>
+                      <span className="material-symbols-outlined text-xs text-huntsman-oxblood">location_on</span>
                       <span className="font-body text-[11px] leading-[14px] tracking-[1.5px] text-huntsman-slate uppercase">{test.location}</span>
                     </div>
                   </div>
@@ -234,24 +321,24 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         </section>
       )}
 
-      {/* Commission Form */}
+      {/* ═══════ COMMISSION FORM ═══════ */}
       <CommissionForm defaultGarment={item.garmentValue} />
 
-      {/* FAQ Section */}
+      {/* ═══════ FAQs ═══════ */}
       {faqs.length > 0 && (
-        <section className="border-t border-huntsman-stone py-12 md:py-16">
+        <section className="py-20 md:py-28 border-t border-huntsman-stone">
           <div className="max-w-3xl mx-auto px-4 md:px-8">
-            <h2 className="font-display text-[28px] leading-8 text-huntsman-obsidian mb-8">
+            <h2 className="font-display text-[32px] leading-9 md:text-[40px] md:leading-[46px] text-huntsman-obsidian mb-10" data-reveal>
               {lang === "es" ? "Preguntas Frecuentes" : "Frequently Asked Questions"}
             </h2>
             <div className="border-t border-huntsman-stone">
               {faqs.map((faq, i) => (
-                <details key={i} className="group border-b border-huntsman-stone py-5" open={i === 0}>
-                  <summary className="flex items-center justify-between cursor-pointer list-none gap-4">
-                    <span className="font-body text-base leading-6 font-medium text-huntsman-obsidian">{faq.question}</span>
-                    <span className="material-symbols-outlined text-base text-huntsman-slate group-open:rotate-45 transition-transform shrink-0">add</span>
+                <details key={i} className="group border-b border-huntsman-stone" data-reveal data-reveal-delay={i * 80}>
+                  <summary className="flex items-center justify-between cursor-pointer list-none gap-4 py-6">
+                    <span className="font-body text-[15px] leading-6 font-medium text-huntsman-obsidian">{faq.question}</span>
+                    <span className="material-symbols-outlined text-lg text-huntsman-slate group-open:rotate-45 transition-transform duration-300 shrink-0">add</span>
                   </summary>
-                  <p className="font-body text-[14px] leading-6 text-huntsman-slate pt-2 max-w-2xl">{faq.answer}</p>
+                  <p className="font-body text-[14px] leading-7 text-huntsman-slate pb-6 max-w-2xl">{faq.answer}</p>
                 </details>
               ))}
             </div>
@@ -259,22 +346,26 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
         </section>
       )}
 
-      {/* Related Collections */}
+      {/* ═══════ RELATED — Full-bleed image cards ═══════ */}
       {related.length > 0 && (
-        <section className="bg-huntsman-ivory border-t border-huntsman-stone py-12 md:py-16">
+        <section className="bg-huntsman-obsidian py-20 md:py-28">
           <div className="max-w-[1360px] mx-auto px-4 md:px-8">
-            <h2 className="font-display text-[28px] leading-8 text-huntsman-obsidian mb-8">
+            <h2 className="font-display text-[28px] leading-8 text-white mb-10" data-reveal>
               {lang === "es" ? "Otras Colecciones" : "Other Collections"}
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {related.map((c) => {
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {related.map((c, i) => {
                 const rTitle = lang === "es" && c.translations?.es?.title ? c.translations.es.title : c.title;
                 return (
-                  <Link key={c.id} href={`/collections/${c.slug}`} className="group flex flex-col gap-3">
+                  <Link key={c.id} href={`/collections/${c.slug}`} className="group flex flex-col gap-4" data-reveal data-reveal-delay={i * 150}>
                     <div className="aspect-[16/10] relative overflow-hidden">
                       <Image src={c.heroImage} alt={rTitle} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="33vw" />
+                      <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-300" />
                     </div>
-                    <h3 className="font-display text-xl leading-6 text-huntsman-obsidian group-hover:text-huntsman-oxblood transition-colors">{rTitle}</h3>
+                    <div className="flex items-center justify-between">
+                      <h3 className="font-display text-xl leading-6 text-white group-hover:text-huntsman-oxblood transition-colors">{rTitle}</h3>
+                      <span className="material-symbols-outlined text-sm text-white/30 group-hover:text-huntsman-oxblood group-hover:translate-x-1 transition-all">east</span>
+                    </div>
                   </Link>
                 );
               })}
@@ -294,6 +385,6 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
       </div>
 
       <Footer />
-    </>
+    </div>
   );
 }
