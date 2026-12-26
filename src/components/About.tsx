@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLang } from "@/lib/LangContext";
 import { CRAFT_IMG } from "@/lib/data";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export default function About() {
   const { t } = useLang();
@@ -12,17 +13,20 @@ export default function About() {
       <div className="max-w-[1360px] mx-auto px-5 sm:px-4 md:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
           {/* Image */}
-          <div className="relative aspect-[4/5] overflow-hidden">
-            <Image
-              src={CRAFT_IMG}
-              alt={t("about.imgAlt")}
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-            />
-          </div>
+          <ScrollReveal direction="left">
+            <div className="relative aspect-[4/5] overflow-hidden">
+              <Image
+                src={CRAFT_IMG}
+                alt={t("about.imgAlt")}
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </div>
+          </ScrollReveal>
 
           {/* Copy */}
+          <ScrollReveal direction="right">
           <div className="flex flex-col gap-5 sm:gap-6 max-w-lg">
             <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase">
               {t("about.eyebrow")}
@@ -66,6 +70,7 @@ export default function About() {
               <span className="material-symbols-outlined text-base">east</span>
             </a>
           </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>

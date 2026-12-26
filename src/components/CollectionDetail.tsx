@@ -105,7 +105,7 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
             {t?.excerpt ?? item.excerpt}
           </p>
           <div className="flex items-center gap-6 mt-8" data-reveal data-reveal-delay="500">
-            <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
+            <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
               <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
                 {lang === "es" ? "Iniciar Comisión" : "Begin Commission"}
               </span>
@@ -162,7 +162,7 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
               {lang === "es" ? "Felix Suarez le presenta telas curadas de los mejores molinos del mundo — en su oficina, club o residencia." : "Felix Suarez walks you through curated cloth books from the world's finest mills — at your office, club, or residence."}
             </p>
           </div>
-          <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-obsidian text-white hover:bg-huntsman-oxblood transition-all duration-300">
+          <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-obsidian text-white hover:bg-huntsman-oxblood transition-all duration-300">
             <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
               {lang === "es" ? "Reservar Cita Privada" : "Book a Private Fitting"}
             </span>
@@ -224,7 +224,7 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
               {lang === "es" ? "Cada comisión comienza con 28 medidas posturales. Su patrón personal viaja con nosotros a cada ciudad." : "Every commission starts with 28 posture measurements. Your personal pattern travels with us to every city."}
             </p>
           </div>
-          <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
+          <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 shrink-0 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
             <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
               {lang === "es" ? "Comenzar Su Comisión" : "Begin Your Commission"}
             </span>
@@ -342,7 +342,7 @@ export default function CollectionDetail({ item }: { item: CollectionItem }) {
             </div>
             {/* CTA after process timeline */}
             <div className="text-center mt-16" data-reveal>
-              <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-huntsman-obsidian transition-all duration-300">
+              <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-huntsman-obsidian transition-all duration-300">
                 <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
                   {lang === "es" ? "Comenzar Su Comisión" : "Start Your Commission"}
                 </span>

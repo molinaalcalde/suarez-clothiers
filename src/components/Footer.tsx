@@ -9,12 +9,23 @@ export default function Footer() {
   const { t } = useLang();
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState(false);
 
   const handleNewsletter = async (e: React.FormEvent) => {
     e.preventDefault();
-    try { await fetch("/api/newsletter", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email }) }); } catch { /* silent */ }
-    setSubscribed(true);
-    setEmail("");
+    setSubmitting(true);
+    setError(false);
+    try {
+      const res = await fetch("/api/newsletter", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email }) });
+      if (!res.ok) throw new Error("Newsletter signup failed");
+      setSubscribed(true);
+      setEmail("");
+    } catch {
+      setError(true);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -25,10 +36,13 @@ export default function Footer() {
             <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white uppercase">{t("footer.discover")}</span>
             <p className="font-body text-[13px] leading-[21px] tracking-[0.1px] text-white/75 max-w-sm">{t("footer.discoverDesc")}</p>
             {!subscribed ? (
-              <form onSubmit={handleNewsletter} className="flex items-stretch max-w-sm">
-                <input type="email" required placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} aria-label="Email" className="flex-1 bg-white text-huntsman-obsidian px-4 py-3 text-[13px] border-0 focus:ring-0 min-w-0" />
-                <button type="submit" className="px-5 sm:px-6 py-3 border border-white text-white font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase hover:bg-white hover:text-huntsman-obsidian active:scale-95 transition-all shrink-0">{t("footer.signup")}</button>
-              </form>
+              <>
+                <form onSubmit={handleNewsletter} className="flex items-stretch max-w-sm">
+                  <input type="email" required placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} aria-label="Email" className="flex-1 bg-white text-huntsman-obsidian px-4 py-3 text-[13px] border-0 focus:ring-0 min-w-0" disabled={submitting} />
+                  <button type="submit" disabled={submitting} className="px-5 sm:px-6 py-3 border border-white text-white font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase hover:bg-white hover:text-huntsman-obsidian active:scale-95 transition-all shrink-0 disabled:opacity-50 disabled:cursor-not-allowed">{submitting ? t("footer.sending") : t("footer.signup")}</button>
+                </form>
+                {error && <p className="font-body text-[13px] text-red-400 mt-2">{t("footer.error")}</p>}
+              </>
             ) : (
               <p className="font-body text-[13px] text-huntsman-gold">{t("footer.subscribed")}</p>
             )}
@@ -43,15 +57,15 @@ export default function Footer() {
             <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white uppercase mb-2">{t("footer.about")}</span>
             <a href="/collections" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.arenas")}</a>
             <a href="/the-craft" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.bespoke")}</a>
-            <a href="#perspectives" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.patrons")}</a>
-            <a href="#commission" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.ticket")}</a>
+            <a href="/#perspectives" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.patrons")}</a>
+            <a href="/#commission" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.about.ticket")}</a>
           </div>
           <div className="md:col-span-3 flex flex-col gap-1">
             <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white uppercase mb-2">{t("footer.help")}</span>
             <a href="mailto:concierge@suarezclothiers.com" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold break-all sm:break-normal">concierge@suarezclothiers.com</a>
             <a href="tel:+12125550194" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">+1 (212) 555-0194</a>
-            <a href="#commission" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.help.appointment")}</a>
-            <a href="#faq" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.help.faqs")}</a>
+            <a href="/#commission" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.help.appointment")}</a>
+            <a href="/#faq" className="font-body text-[13px] leading-[28px] sm:leading-[21px] text-white/75 hover:text-white active:text-huntsman-gold">{t("footer.help.faqs")}</a>
           </div>
           <div className="md:col-span-2 flex flex-col gap-1">
             <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-white uppercase mb-2">{t("footer.locations")}</span>

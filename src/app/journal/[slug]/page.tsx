@@ -25,6 +25,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       authors: [article.author],
       images: [{ url: article.image, width: 1200, height: 630 }],
     },
+    alternates: {
+      languages: {
+        en: `/journal/${article.slug}`,
+        es: `/journal/${article.slug}`,
+      },
+    },
   };
 }
 

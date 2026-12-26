@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, useCallback, type ReactNode } from "react";
+import { createContext, useContext, useState, useCallback, useEffect, type ReactNode } from "react";
 
 type Locale = "en" | "es";
 
@@ -238,6 +238,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "footer.locations.nyDesc": "Weekly Private Fittings",
     "footer.locations.trunk": "US Trunk Shows",
     "footer.locations.trunkDesc": "Palm Beach \u00B7 Chicago \u00B7 Dallas \u00B7 Beverly Hills",
+    "footer.sending": "Sending...",
+    "footer.error": "Something went wrong. Please try again.",
     "footer.copyright": "\u00A9 2027 Suarez e Hijos. All Rights Reserved.",
 
     // 404
@@ -472,6 +474,8 @@ const translations: Record<Locale, Record<string, string>> = {
     "footer.locations.nyDesc": "Pruebas Privadas Semanales",
     "footer.locations.trunk": "Trunk Shows EE.UU.",
     "footer.locations.trunkDesc": "Palm Beach \u00B7 Chicago \u00B7 Dallas \u00B7 Beverly Hills",
+    "footer.sending": "Enviando...",
+    "footer.error": "Algo sali\u00F3 mal. Intente de nuevo.",
     "footer.copyright": "\u00A9 2027 Suarez e Hijos. Todos los Derechos Reservados.",
 
     // 404
@@ -484,7 +488,23 @@ const translations: Record<Locale, Record<string, string>> = {
 const LangContext = createContext<LangContextType | null>(null);
 
 export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Locale>("en");
+  const [lang, setLangState] = useState<Locale>("en");
+
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const stored = localStorage.getItem("lang");
+      if (stored === "en" || stored === "es") {
+        setLangState(stored);
+      }
+    }
+  }, []);
+
+  const setLang = useCallback((newLang: Locale) => {
+    setLangState(newLang);
+    if (typeof window !== "undefined") {
+      localStorage.setItem("lang", newLang);
+    }
+  }, []);
 
   const t = useCallback(
     (key: string): string => translations[lang][key] ?? translations.en[key] ?? key,

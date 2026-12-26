@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { journalArticles } from "@/data/journalArticles";
 import { useLang } from "@/lib/LangContext";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export default function JournalPreview() {
   const { lang, t } = useLang();
@@ -20,29 +21,32 @@ export default function JournalPreview() {
     <section id="journal" className="py-16 sm:py-20 md:py-28 bg-huntsman-ivory border-b border-huntsman-stone">
       <div className="max-w-[1360px] mx-auto px-5 sm:px-4 md:px-8">
         {/* Header */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4 mb-10 sm:mb-12">
-          <div>
-            <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-2">
-              {t("journal.eyebrow")}
-            </span>
-            <h2 className="font-display text-[26px] leading-[30px] sm:text-[28px] sm:leading-8 md:text-4xl md:leading-[42px] md:tracking-[-0.3px] text-huntsman-obsidian">
-              {t("journal.title")}
-            </h2>
+        <ScrollReveal>
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4 mb-10 sm:mb-12">
+            <div>
+              <span className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2.5px] font-semibold text-huntsman-oxblood uppercase block mb-2">
+                {t("journal.eyebrow")}
+              </span>
+              <h2 className="font-display text-[26px] leading-[30px] sm:text-[28px] sm:leading-8 md:text-4xl md:leading-[42px] md:tracking-[-0.3px] text-huntsman-obsidian">
+                {t("journal.title")}
+              </h2>
+            </div>
+            <Link
+              href="/journal"
+              className="inline-flex items-center gap-2 font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-obsidian uppercase underline underline-offset-4 hover:text-huntsman-oxblood w-fit"
+            >
+              {t("journal.viewAll")}
+              <span className="material-symbols-outlined text-sm">east</span>
+            </Link>
           </div>
-          <Link
-            href="/journal"
-            className="inline-flex items-center gap-2 font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-obsidian uppercase underline underline-offset-4 hover:text-huntsman-oxblood w-fit"
-          >
-            {t("journal.viewAll")}
-            <span className="material-symbols-outlined text-sm">east</span>
-          </Link>
-        </div>
+        </ScrollReveal>
 
         {/* Featured + Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8">
           {/* Featured article (first) */}
           {articles[0] && (
-            <Link href={`/journal/${articles[0].slug}`} className="lg:col-span-7 group flex flex-col gap-4 active:scale-[0.99] transition-transform">
+            <ScrollReveal className="lg:col-span-7">
+            <Link href={`/journal/${articles[0].slug}`} className="group flex flex-col gap-4 active:scale-[0.99] transition-transform">
               <div className="aspect-[16/10] relative overflow-hidden">
                 <Image
                   src={articles[0].image}
@@ -62,12 +66,14 @@ export default function JournalPreview() {
                 </div>
               </div>
             </Link>
+            </ScrollReveal>
           )}
 
           {/* Side articles */}
           <div className="lg:col-span-5 flex flex-col gap-5 sm:gap-6">
-            {articles.slice(1).map((article) => (
-              <Link key={article.id} href={`/journal/${article.slug}`} className="group flex gap-4 sm:gap-5 items-start active:scale-[0.98] transition-transform">
+            {articles.slice(1).map((article, i) => (
+              <ScrollReveal key={article.id} delay={(i + 1) * 0.1}>
+              <Link href={`/journal/${article.slug}`} className="group flex gap-4 sm:gap-5 items-start active:scale-[0.98] transition-transform">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-36 md:h-36 relative overflow-hidden shrink-0">
                   <Image
                     src={article.image}
@@ -89,6 +95,7 @@ export default function JournalPreview() {
                   </p>
                 </div>
               </Link>
+              </ScrollReveal>
             ))}
           </div>
         </div>

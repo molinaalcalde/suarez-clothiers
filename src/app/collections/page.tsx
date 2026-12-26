@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/images/hero-cigar-lounge.jpg", width: 1200, height: 630 }],
   },
+  alternates: {
+    languages: {
+      en: "/collections",
+      es: "/collections",
+    },
+  },
 };
 
 export default function CollectionsPage() {

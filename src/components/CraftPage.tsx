@@ -146,7 +146,7 @@ export default function CraftPage() {
             {data.heroSubtitle}
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 mt-8" data-reveal data-reveal-delay="500">
-            <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
+            <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300">
               <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
                 {lang === "es" ? "Reservar Consulta" : "Book a Consultation"}
               </span>
@@ -353,7 +353,7 @@ export default function CraftPage() {
           </div>
           {/* CTA after timeline */}
           <div className="text-center mt-16" data-reveal>
-            <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-huntsman-obsidian transition-all duration-300">
+            <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-huntsman-obsidian transition-all duration-300">
               <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
                 {lang === "es" ? "Comenzar Su Viaje" : "Start Your Journey"}
               </span>
@@ -428,7 +428,7 @@ export default function CraftPage() {
               ? "28 medidas posturales, telas de Loro Piana y Dormeuil, y un patrón archivado bajo su nombre."
               : "28 posture measurements, cloth from Loro Piana and Dormeuil, and a pattern archived under your name."}
           </p>
-          <a href="#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300" data-reveal data-reveal-delay="300">
+          <a href="/#commission" className="inline-flex items-center gap-2 px-8 py-4 bg-huntsman-oxblood text-white hover:bg-white hover:text-huntsman-obsidian transition-all duration-300" data-reveal data-reveal-delay="300">
             <span className="font-body text-[11px] leading-[14px] tracking-[2px] font-semibold uppercase">
               {lang === "es" ? "Reservar Consulta Gratuita" : "Book Free Consultation"}
             </span>

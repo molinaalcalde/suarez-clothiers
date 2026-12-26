@@ -11,6 +11,12 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/images/craft.jpg", width: 1200, height: 630 }],
   },
+  alternates: {
+    languages: {
+      en: "/the-craft",
+      es: "/the-craft",
+    },
+  },
 };
 
 export default function TheCraftPage() {
