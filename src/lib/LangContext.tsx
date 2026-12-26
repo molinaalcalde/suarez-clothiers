@@ -46,7 +46,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Wardrobe
     "wardrobe.eyebrow": "The Complete Wardrobe",
-    "wardrobe.title": "More Than Suits. Everything a Gentleman Needs.",
+    "wardrobe.title": "Every Garment, Built by Hand for You.",
     "wardrobe.tagline": "Commissioned. Never Manufactured.",
     "wardrobe.0.fabric": "Super 150s Flannel",
     "wardrobe.0.title": "The Bespoke Suit",
@@ -206,16 +206,16 @@ const translations: Record<Locale, Record<string, string>> = {
     // FAQ
     "faq.eyebrow": "Common Questions",
     "faq.title": "Before Your First Fitting",
-    "faq.0.q": "Why appointment-only? Why not sell online?",
-    "faq.0.a": "Because a size chart can\u2019t read your posture. True bespoke requires studying how you stand, how your shoulders sit, how you move. We draft a paper pattern unique to your body \u2014 something no algorithm can replicate.",
-    "faq.1.q": "How do golf, dining, and lounge garments differ?",
-    "faq.1.a": "Everything changes: armhole height, canvas weight, cloth twist, lining construction. Golf pieces use action-back pleats and crease-resistant merino. Dining jackets are weightless Spalla Camicia cashmere. Lounge suits use full-canvas worsted for structured comfort while seated.",
-    "faq.2.q": "Which cities do you serve?",
-    "faq.2.a": "Weekly in New York and New Jersey. Seasonally in Palm Beach, Chicago, Dallas, and Beverly Hills. We fit at your office, club, residence, or hotel suite \u2014 wherever you\u2019re most comfortable.",
-    "faq.3.q": "How long does a commission take?",
-    "faq.3.a": "Seven weeks from first measurement to delivery. That includes two in-person fittings: a basted canvas fitting at week four to refine the structure, and a final fitting before delivery.",
-    "faq.4.q": "What should I expect to invest?",
-    "faq.4.a": "Each commission represents 35+ hours of handwork, two in-person fittings, cloth from the world\u2019s most distinguished mills, and a personal pattern archived under your name. Investment is discussed transparently during your private consultation \u2014 no surprises, no pressure.",
+    "faq.0.q": "Why does Suarez e Hijos only work by private appointment?",
+    "faq.0.a": "Because a size chart cannot read your posture. True bespoke tailoring requires studying how you stand, how your shoulders sit, how you move through a room. Suarez e Hijos takes 28 posture measurements in person \u2014 capturing shoulder pitch, chest prominence, hip tilt, and natural stance \u2014 to draft a paper pattern unique to your body. No algorithm or online tool can replicate this process. We travel to your office, home, or private club in New York, New Jersey, Palm Beach, Chicago, Dallas, and Beverly Hills because how you stand in your own space tells us more than any controlled showroom ever could.",
+    "faq.1.q": "How are bespoke golf, dining, and lounge garments cut differently?",
+    "faq.1.a": "Every construction detail changes based on where you will wear the garment. Golf and country club pieces use high-twist Dormeuil merino with action-back pleats and a raised armhole for full swing rotation. Fine dining jackets are weightless Spalla Camicia cashmere with no padding \u2014 pure drape that moves like a second skin through a four-hour dinner. Cigar lounge suits use breathable full-canvas worsteds with a wider chest and lower buttoning point, optimized for seated comfort. The cloth weight, canvas density, shoulder construction, and armhole height all change based on context. This is bespoke \u2014 not one pattern adjusted, but a different engineering approach for every setting.",
+    "faq.2.q": "Which US cities does Suarez e Hijos visit for private fittings?",
+    "faq.2.a": "Suarez e Hijos meets clients weekly in New York and New Jersey through private office, residence, and club visits. Throughout the year, we conduct scheduled trunk shows across Palm Beach, Chicago, Dallas, and Beverly Hills at clients\u2019 preferred locations. For clients who split time between cities, we maintain a single archived pattern that travels with us \u2014 your fitting in Palm Beach builds on your pattern from New Jersey. We do not operate a retail showroom; every fitting is a private appointment at a location you choose.",
+    "faq.3.q": "How long does a full bespoke commission take?",
+    "faq.3.a": "Seven weeks from first measurement to final delivery. The process includes three touchpoints: an initial consultation with 28 posture measurements in week one, a basted canvas fitting in week four where the jacket is tried on in structural form with seams left open for adjustment, and the final fitting and delivery in week seven. Trousers and shirts follow a compressed five-week timeline. For wedding commissions, we recommend beginning at least ten to twelve weeks before the event.",
+    "faq.4.q": "What is the investment for a bespoke suit from Suarez e Hijos?",
+    "faq.4.a": "Each commission represents 35+ hours of skilled handwork, two private in-person fittings, cloth from the world\u2019s most distinguished mills \u2014 Loro Piana, Dormeuil, Holland & Sherry \u2014 and a personal paper pattern archived under your name for life. The exact investment depends on garment type, cloth selection, and construction details. We discuss pricing transparently during your private consultation after you have selected your cloth and style \u2014 no surprises, no published prices, because every commission is as unique as the garment itself.",
 
     // Footer
     "footer.discover": "Stay in the Loop",
@@ -277,7 +277,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Wardrobe
     "wardrobe.eyebrow": "El Guardarropa Completo",
-    "wardrobe.title": "M\u00E1s Que Trajes. Todo Lo Que Un Caballero Necesita.",
+    "wardrobe.title": "Cada Prenda, Construida a Mano Para Usted.",
     "wardrobe.tagline": "Comisionado. Nunca Fabricado.",
     "wardrobe.0.fabric": "Franela Super 150s",
     "wardrobe.0.title": "El Traje a Medida",
@@ -289,10 +289,10 @@ const translations: Record<Locale, Record<string, string>> = {
     "wardrobe.2.title": "Sobretodos y Abrigos",
     "wardrobe.2.cta": "Comisionar",
     "wardrobe.3.fabric": "Gamuza \u00B7 Algod\u00F3n \u00B7 Gabardina",
-    "wardrobe.3.title": "Ropa de Exterior",
+    "wardrobe.3.title": "Prendas de Exterior",
     "wardrobe.3.cta": "Comisionar",
     "wardrobe.4.fabric": "Terciopelo de Seda \u00B7 Barathea \u00B7 Mohair",
-    "wardrobe.4.title": "Ropa de Noche",
+    "wardrobe.4.title": "Traje de Gala",
     "wardrobe.4.cta": "Comisionar",
     "wardrobe.5.fabric": "Algod\u00F3n Sea Island \u00B7 Seda",
     "wardrobe.5.title": "Camisas y Accesorios",
@@ -332,8 +332,8 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Locations
     "locations.eyebrow": "El Circuito del Cliente Privado",
-    "locations.title": "Suarez e Hijos Lo Viste Donde Usted Vive \u2014 No Donde Alquilamos",
-    "locations.description": "Manhattan cada semana. Palm Beach en invierno. Su oficina, su club, su residencia. Sin gastos de showroom. Sin sobreprecio de retail. Solo un cortador, sus libros de telas y su agenda.",
+    "locations.title": "Lo Vestimos Donde Usted Vive \u2014 No Donde Alquilamos",
+    "locations.description": "Manhattan cada semana. Palm Beach en invierno. Su oficina, su club, su residencia. Sin gastos de showroom. Sin sobreprecio de retail. Solo un maestro cortador, sus libros de telas y la agenda de usted.",
     "locations.0.schedule": "Semanal \u00B7 Sede Principal",
     "locations.0.title": "Nueva York y NJ",
     "locations.1.schedule": "Ene \u2013 Mar \u00B7 Circuito de Invierno",
@@ -344,7 +344,7 @@ const translations: Record<Locale, Record<string, string>> = {
 
     // Commission Form
     "commission.eyebrow": "Su Comisi\u00F3n",
-    "commission.title": "Componga Su Comisi\u00F3n",
+    "commission.title": "\u00BFQu\u00E9 Creamos Para Usted?",
     "commission.tab1": "Prenda",
     "commission.tab1.sub": "\u00BFQu\u00E9 creamos?",
     "commission.tab2": "Ocasi\u00F3n y Ciudad",
@@ -437,16 +437,16 @@ const translations: Record<Locale, Record<string, string>> = {
     // FAQ
     "faq.eyebrow": "Preguntas Comunes",
     "faq.title": "Antes de Su Primera Prueba",
-    "faq.0.q": "\u00BFPor qu\u00E9 solo con cita? \u00BFPor qu\u00E9 no venden en l\u00EDnea?",
-    "faq.0.a": "Porque una tabla de tallas no puede leer su postura. La verdadera sastrer\u00EDa a medida requiere estudiar c\u00F3mo se para, c\u00F3mo se sientan sus hombros, c\u00F3mo se mueve. Trazamos un patr\u00F3n en papel \u00FAnico para su cuerpo \u2014 algo que ning\u00FAn algoritmo puede replicar.",
-    "faq.1.q": "\u00BFC\u00F3mo difieren las prendas de golf, cena y sal\u00F3n?",
-    "faq.1.a": "Todo cambia: altura de sisa, peso de entretela, torsi\u00F3n de tela, construcci\u00F3n de forro. Las piezas de golf usan pliegues de espalda de acci\u00F3n y merino anti-arrugas. Los sacos de cena son cachemira Spalla Camicia sin peso. Los trajes de sal\u00F3n usan estambre full-canvas para confort estructurado mientras se est\u00E1 sentado.",
-    "faq.2.q": "\u00BFQu\u00E9 ciudades atienden?",
-    "faq.2.a": "Semanalmente en Nueva York y Nueva Jersey. Por temporada en Palm Beach, Chicago, Dallas y Beverly Hills. Hacemos pruebas en su oficina, club, residencia o suite de hotel \u2014 donde usted se sienta m\u00E1s c\u00F3modo.",
-    "faq.3.q": "\u00BFCu\u00E1nto tarda una comisi\u00F3n?",
-    "faq.3.a": "Siete semanas desde la primera medici\u00F3n hasta la entrega. Incluye dos pruebas en persona: una prueba de entretela hilvanada en la semana cuatro para refinar la estructura, y una prueba final antes de la entrega.",
-    "faq.4.q": "\u00BFCu\u00E1l es la inversi\u00F3n esperada?",
-    "faq.4.a": "Cada comisi\u00F3n representa m\u00E1s de 35 horas de trabajo manual, dos pruebas en persona, telas de las casas textiles m\u00E1s distinguidas del mundo, y un patr\u00F3n personal archivado bajo su nombre. La inversi\u00F3n se discute con transparencia durante su consulta privada \u2014 sin sorpresas, sin presi\u00F3n.",
+    "faq.0.q": "\u00BFPor qu\u00E9 Suarez e Hijos trabaja solo con cita privada?",
+    "faq.0.a": "Porque una tabla de tallas no puede leer su postura. La verdadera sastrer\u00EDa a medida requiere estudiar c\u00F3mo se para, c\u00F3mo se sientan sus hombros, c\u00F3mo se mueve por una habitaci\u00F3n. Suarez e Hijos toma 28 medidas posturales en persona \u2014 capturando la inclinaci\u00F3n del hombro, prominencia del pecho, inclinaci\u00F3n de cadera y postura natural \u2014 para trazar un patr\u00F3n de papel \u00FAnico para su cuerpo. Ning\u00FAn algoritmo ni herramienta digital puede replicar este proceso. Viajamos a su oficina, hogar o club privado en Nueva York, Nueva Jersey, Palm Beach, Chicago, Dallas y Beverly Hills porque c\u00F3mo se para usted en su propio espacio nos dice m\u00E1s que cualquier showroom.",
+    "faq.1.q": "\u00BFC\u00F3mo difiere el corte entre prendas de golf, cena y sal\u00F3n?",
+    "faq.1.a": "Cada detalle de construcci\u00F3n cambia seg\u00FAn d\u00F3nde usar\u00E1 la prenda. Las piezas de golf y country club usan merino high-twist de Dormeuil con pliegues de acci\u00F3n y sisa elevada para rotaci\u00F3n completa del swing. Los sacos de cena son cachemira Spalla Camicia sin relleno \u2014 puro drapeado que se mueve como una segunda piel durante una cena de cuatro horas. Los trajes de sal\u00F3n de puros usan estambre full-canvas transpirable con pecho m\u00E1s amplio y botonadura baja, optimizados para confort sentado. El peso de tela, densidad de entretela, construcci\u00F3n de hombro y altura de sisa cambian seg\u00FAn el contexto. Esto es bespoke \u2014 no un patr\u00F3n ajustado, sino un enfoque de ingenier\u00EDa diferente para cada entorno.",
+    "faq.2.q": "\u00BFQu\u00E9 ciudades de EE.UU. visita Suarez e Hijos para pruebas privadas?",
+    "faq.2.a": "Suarez e Hijos atiende clientes semanalmente en Nueva York y Nueva Jersey mediante visitas privadas a oficinas, residencias y clubes. Durante el a\u00F1o, realizamos trunk shows programados en Palm Beach, Chicago, Dallas y Beverly Hills en las ubicaciones preferidas de cada cliente. Para clientes que dividen su tiempo entre ciudades, mantenemos un \u00FAnico patr\u00F3n archivado que viaja con nosotros \u2014 su prueba en Palm Beach se basa en su patr\u00F3n de Nueva Jersey. No operamos showroom; cada prueba es una cita privada en el lugar que usted elija.",
+    "faq.3.q": "\u00BFCu\u00E1nto tarda una comisi\u00F3n completa a medida?",
+    "faq.3.a": "Siete semanas desde la primera medici\u00F3n hasta la entrega final. El proceso incluye tres instancias: una consulta inicial con 28 medidas posturales en la semana uno, una prueba de entretela hilvanada en la semana cuatro donde la chaqueta se prueba en forma estructural con costuras abiertas para ajustes, y la prueba final con entrega en la semana siete. Pantalones y camisas siguen un cronograma comprimido de cinco semanas. Para comisiones de boda, recomendamos comenzar al menos diez a doce semanas antes del evento.",
+    "faq.4.q": "\u00BFCu\u00E1l es la inversi\u00F3n para un traje a medida de Suarez e Hijos?",
+    "faq.4.a": "Cada comisi\u00F3n representa m\u00E1s de 35 horas de trabajo manual especializado, dos pruebas privadas en persona, telas de los molinos m\u00E1s distinguidos del mundo \u2014 Loro Piana, Dormeuil, Holland & Sherry \u2014 y un patr\u00F3n personal de papel archivado bajo su nombre de por vida. La inversi\u00F3n exacta depende del tipo de prenda, selecci\u00F3n de tela y detalles de construcci\u00F3n. Discutimos precios con transparencia durante su consulta privada despu\u00E9s de seleccionar tela y estilo \u2014 sin sorpresas, sin precios publicados, porque cada comisi\u00F3n es tan \u00FAnica como la prenda misma.",
 
     // Footer
     "footer.discover": "Mant\u00E9ngase al D\u00EDa",

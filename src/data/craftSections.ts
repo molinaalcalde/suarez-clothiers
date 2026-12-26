@@ -197,7 +197,7 @@ La prenda completada — completamente entrelada, terminada a mano, planchada y 
     { name: "Scabal", origin: "Bruselas, Bélgica", specialty: "Merinos superfinos, mezclas de seda y barathea de noche. Precisión belga y lujo." },
     { name: "Fox Brothers", origin: "Wellington, Somerset", specialty: "Franelas y melton desde 1772. El molino de franela más histórico del mundo." },
     { name: "W. Bill", origin: "Huddersfield, Inglaterra", specialty: "Harris Tweed, Donegal y cuadros heritage. Tweeds tejidos a mano con origen protegido." },
-    { name: "Dugdale Bros", origin: "Huddersfield, Inglaterra", specialty: "Franelas de Yorkshire y telas covert. Telas inglesas de peso pesado para abrigos." },
+    { name: "Dugdale Bros", origin: "Huddersfield, Inglaterra", specialty: "Franelas de Yorkshire y telas covert. Telas inglesas de alto gramaje para abrigos y sastrería de invierno." },
     { name: "Thomas Mason", origin: "Bérgamo, Italia", specialty: "Camisería fina en broadcloth, popelina y Oxford. El referente para telas de camisa italianas." },
   ],
 
