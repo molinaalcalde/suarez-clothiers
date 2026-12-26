@@ -268,11 +268,13 @@ Un hombro desestructurado, inspirado en Nápoles, que recoge la cabeza de la man
     garmentValue: "Evening & Velvet Dinner Jacket",
     heroImage: "/images/hero-gala.jpg",
     heroAlt: "Bespoke wedding suit and black-tie dinner jacket by Suarez e Hijos, custom wedding tailor New Jersey",
-    excerpt: "Your wedding suit, built from scratch. Full-canvas construction, hand-finished buttonholes, and a silhouette designed for the most photographed day of your life — and every black-tie evening after it.",
+    excerpt: "The suit that appears in every photograph for the next fifty years. Full-canvas construction that breathes through a fourteen-hour ceremony while fused rental jackets trap heat by hour three. Milanese buttonholes cut by hand. Working surgeon\u2019s cuffs. A silhouette calibrated for the aisle, the first dance, and every black-tie evening that follows \u2014 because a bespoke wedding suit is not a costume. It is the first chapter of your permanent wardrobe.",
 
-    constructionContent: `## The Wedding Suit: Built for the Day That Defines the Wardrobe
+    constructionContent: `## The Wedding Suit: Built for the Day — and Every Photograph After It
 
-A wedding suit is not a costume. It is the first serious garment many men commission — and the one that will appear in every photograph for generations. At Suarez e Hijos, we approach a wedding commission with the same full-canvas construction used for every bespoke suit, but with heightened attention to two factors: how the garment photographs under varied lighting, and how it moves through twelve or more hours of standing, sitting, dancing, and greeting.
+A wedding suit is not a costume you rent for a night and forget. It is — for many men — the first garment built entirely for their body, and the one that will hang in every anniversary frame, every family portrait, every album opened at a dining table for the next half century.
+
+Felix approaches a wedding commission the way a watchmaker approaches a first piece: knowing it will be scrutinized for decades. The cloth must photograph under candlelight and daylight. The shoulders must hold their line from the ceremony through the last dance. The trousers must look as sharp at midnight as they did at three in the afternoon. We have dressed grooms who stood for fourteen hours — greeting, dancing, lifting children, sitting through toasts — and walked out without a single pulled seam. That is not luck. It is what happens when horsehair canvas floats against the cloth instead of being glued to it.
 
 ### Full-Canvas Construction for All-Day Comfort
 
@@ -383,13 +385,15 @@ Matching or contrasting waistcoat adds a layer of formality and allows the groom
     translations: {
       es: {
         title: "Trajes de Boda y Etiqueta",
-        excerpt: "Su traje de boda, construido desde cero. Construcción full-canvas, ojales terminados a mano, y una silueta diseñada para el día más fotografiado de su vida — y cada noche de gala después.",
+        excerpt: "El traje que aparece en cada fotograf\u00EDa por los pr\u00F3ximos cincuenta a\u00F1os. Construcci\u00F3n full-canvas que respira durante una ceremonia de catorce horas mientras las chaquetas alquiladas atrapan el calor a la tercera hora. Ojales milaneses cortados a mano. Pu\u00F1os de cirujano funcionales. Una silueta calibrada para el altar, el primer baile y cada noche de etiqueta que siga \u2014 porque un traje de boda a medida no es un disfraz. Es el primer cap\u00EDtulo de su guardarropa permanente.",
 
-        constructionContent: `## El Traje de Boda: Construido para el Día que Define el Guardarropa
+        constructionContent: `## El Traje de Boda: Construido para el D\u00EDa \u2014 y Cada Fotograf\u00EDa Despu\u00E9s
 
-Un traje de boda no es un disfraz. Es la primera prenda seria que muchos hombres comisionan — y la que aparecerá en cada fotografía por generaciones. En Suarez e Hijos, abordamos una comisión de boda con la misma construcción full-canvas utilizada para cada traje a medida, pero con atención elevada a dos factores: cómo la prenda fotografía bajo iluminación variada, y cómo se mueve durante doce o más horas de estar de pie, sentado, bailando y saludando.
+Un traje de boda no es un disfraz que se alquila una noche y se olvida. Es \u2014 para muchos hombres \u2014 la primera prenda construida enteramente para su cuerpo, y la que colgar\u00E1 en cada marco de aniversario, cada retrato familiar, cada \u00E1lbum que se abre en una mesa por los pr\u00F3ximos cincuenta a\u00F1os.
 
-### Construcción Full-Canvas para Comodidad Todo el Día
+Felix aborda una comisi\u00F3n de boda como un relojero aborda su primera pieza: sabiendo que ser\u00E1 escrutinizada durante d\u00E9cadas. La tela debe fotografiar bajo luz de velas y luz natural. Los hombros deben mantener su l\u00EDnea desde la ceremonia hasta el \u00FAltimo baile. Los pantalones deben verse tan afilados a medianoche como a las tres de la tarde. Hemos vestido novios que estuvieron de pie catorce horas \u2014 saludando, bailando, levantando ni\u00F1os, sentados durante brindis \u2014 y salieron sin una sola costura tirada. Eso no es suerte. Es lo que sucede cuando la entretela de crin flota contra la tela en vez de estar pegada con adhesivo.
+
+### Construcci\u00F3n Full-Canvas para Comodidad Todo el D\u00EDa
 
 La entretela flotante de crin es crítica para un traje de boda. Durante una ceremonia y recepción que puede abarcar de ocho a catorce horas, una chaqueta fusionada atrapa el calor contra el cuerpo y restringe el movimiento natural. Una chaqueta full-canvas respira — el aire circula entre la tela exterior y la entretela flotante, regulando la temperatura mientras se mueve de un salón climatizado a una terraza exterior y de vuelta. La entretela también distribuye el peso de la chaqueta de manera uniforme sobre el pecho y los hombros, eliminando los puntos de presión que causan fatiga en prendas inferiores.
 
@@ -504,11 +508,13 @@ Chaleco a juego o contrastante que agrega una capa de formalidad y permite al no
     garmentValue: "Overcoat or Topcoat",
     heroImage: "/images/hero-golf.jpg",
     heroAlt: "Bespoke overcoat in cashmere by Suarez e Hijos, custom outerwear tailor New Jersey",
-    excerpt: "Overcoats, topcoats, and outerwear engineered for Northeast winters. Cashmere, melton, camel hair, and heavyweight wools — each built on a full-canvas foundation to protect and elevate every suit underneath.",
+    excerpt: "The coat you reach for before you think about it. Cashmere that cuts January wind without weighing you down. Melton that sheds rain and holds its shoulders after three winters. Camel hair so soft your hand reaches for it in the closet before your eyes do. Every overcoat and topcoat built on a full-canvas foundation, fitted over your actual suit during the basted fitting \u2014 because an overcoat that compresses the jacket underneath has failed before you button it.",
 
-    constructionContent: `## Outerwear Construction: Engineering for Weather and Silhouette
+    constructionContent: `## Outerwear: The Garment That Protects Everything Underneath
 
-A bespoke overcoat is not simply a longer jacket. It is an architectural garment that must accomplish two things simultaneously: protect the suit underneath from cold, wind, and rain, and present a clean silhouette that extends — rather than obscures — the lines of the tailored clothing beneath it.
+Most men own overcoats that fight their suits. The shoulder compresses the jacket. The armhole pinches the sleeve head. The collar gaps against the neck because it was cut on a dress form, not over your actual suit. This is the fundamental failure of ready-to-wear outerwear — it ignores the garment beneath it.
+
+At Suarez e Hijos, we fit every overcoat over the suit jacket you will actually wear underneath. This is not a minor detail. It is the difference between a coat that layers seamlessly and one that creates bulk, restriction, and the quiet discomfort that makes you want to take it off the moment you step indoors. The horsehair canvas is cut longer and wider than in a suit jacket, extending into the skirt for shape retention across the full front panel. The collar is hand-set over your suit collar — not a mannequin's — so it sits flush against the neck from every angle, without a millimeter of gap.
 
 ### Full-Canvas Foundation
 
@@ -619,13 +625,15 @@ Hip-length, designed for comfort behind the wheel. A shorter silhouette with a s
     translations: {
       es: {
         title: "Abrigos y Prendas de Exterior",
-        excerpt: "Abrigos, topcoats y prendas de exterior diseñados para los inviernos del noreste. Cachemira, melton, pelo de camello y lanas pesadas — cada uno construido sobre una base full-canvas para proteger y elevar cada traje debajo.",
+        excerpt: "El abrigo por el que extiende la mano antes de pensarlo. Cachemira que corta el viento de enero sin pesarle. Melton que repele la lluvia y mantiene sus hombros despu\u00E9s de tres inviernos. Pelo de camello tan suave que su mano lo busca en el armario antes que sus ojos. Cada overcoat y topcoat construido sobre base full-canvas, probado sobre su traje real durante la prueba hilvanada \u2014 porque un abrigo que comprime la chaqueta debajo ha fallado antes de abotonarlo.",
 
-        constructionContent: `## Construcción de Prendas de Exterior: Ingeniería para Clima y Silueta
+        constructionContent: `## Prendas de Exterior: La Prenda Que Protege Todo Lo Que Lleva Debajo
 
-Un abrigo a medida no es simplemente una chaqueta más larga. Es una prenda arquitectónica que debe lograr dos cosas simultáneamente: proteger el traje debajo del frío, el viento y la lluvia, y presentar una silueta limpia que extienda — en lugar de ocultar — las líneas de la ropa sastre debajo.
+La mayor\u00EDa de los hombres tienen abrigos que pelean contra sus trajes. El hombro comprime la chaqueta. La sisa pellizca la cabeza de la manga. El cuello se separa porque fue cortado sobre un maniqu\u00ED, no sobre su traje real. Este es el fallo fundamental de la confecci\u00F3n en abrigos \u2014 ignora la prenda debajo.
 
-### Fundación Full-Canvas
+En Suarez e Hijos, probamos cada abrigo sobre la chaqueta del traje que usted realmente usar\u00E1 debajo. Esto no es un detalle menor. Es la diferencia entre un abrigo que se superpone sin esfuerzo y uno que crea volumen, restricci\u00F3n y esa incomodidad silenciosa que hace que quiera quit\u00E1rselo en cuanto entra a un lugar. La entretela de crin se corta m\u00E1s larga y ancha que en una chaqueta de traje, extendi\u00E9ndose en el fald\u00F3n para retenci\u00F3n de forma en todo el panel frontal. El cuello se coloca a mano sobre el cuello de su traje \u2014 no el de un maniqu\u00ED \u2014 para que se asiente al ras desde cada \u00E1ngulo, sin un mil\u00EDmetro de separaci\u00F3n.
+
+### Fundaci\u00F3n Full-Canvas
 
 Cada abrigo de Suarez e Hijos se construye sobre una entretela full-canvas, idéntica en principio a nuestra construcción de trajes pero adaptada para telas más pesadas. La entretela de crin en un abrigo se corta más larga y ancha que en una chaqueta de traje, extendiéndose más en el faldón para proporcionar estructura y retención de forma en todo el panel frontal.
 
@@ -740,11 +748,13 @@ Largo hasta la cadera, diseñado para comodidad al volante. Una silueta más cor
     garmentValue: "Full Bespoke Suit",
     heroImage: "/images/hero-fine-dining.jpg",
     heroAlt: "Bespoke trousers in worsted wool by Suarez e Hijos, custom tailored trousers New Jersey",
-    excerpt: "Individually patterned trousers that sit, move, and drape like no off-the-rack pair could. Every pair cut from your unique pattern — high-waisted, mid-rise, or contemporary — in the world's finest worsteds, flannels, and cottons.",
+    excerpt: "The most neglected garment in a man\u2019s wardrobe \u2014 and the one that ruins everything when it\u2019s wrong. A trouser that pulls at the seat, bunches at the knee, or gaps at the waist undermines even the finest jacket above it. Felix drafts each pair from 14 lower-body measurements taken while you stand and sit \u2014 because a trouser that only works in one position doesn\u2019t work at all.",
 
-    constructionContent: `## Trouser Construction: The Most Underestimated Garment
+    constructionContent: `## Bespoke Trousers: The Foundation Everyone Ignores
 
-The trouser is the foundation of a man's silhouette from the waist down, yet it is the garment most often neglected in a wardrobe. A poorly fitting trouser undermines even the finest jacket. At Suarez e Hijos, we draft each trouser from a unique pattern that accounts for your hip shape, thigh dimension, seat curvature, and natural stance — measurements that no standard size chart can capture.
+Here is a truth most tailors won't tell you: the trouser matters more than the jacket. A beautiful jacket over a poorly fitting trouser looks like a costume. A perfectly fitting trouser under even a simple sport coat looks like a man who understands clothes.
+
+The problem with every trouser you've worn off the rack is that it was drafted for a statistical average — a fixed relationship between waist, hip, thigh, and inseam that doesn't exist in any real body. A man with a 34-inch waist might have a cyclist's thighs or a runner's hips, a flat seat or a prominent one, a long rise or a short one. Standard sizing compromises on all of them, and you've been compensating — with a belt cinching excess fabric, with a break that pools on your shoes, with a seat that pulls when you sit. Felix drafts each trouser from 14 individual measurements taken while you stand naturally and while seated, because a trouser must work in both positions or it fails in both.
 
 ### The Individual Pattern
 
@@ -851,13 +861,15 @@ High-waisted with a satin stripe down the outseam, single pleat, and a one-and-a
     translations: {
       es: {
         title: "Pantalones a Medida",
-        excerpt: "Pantalones trazados individualmente que sientan, se mueven y caen como ningún par de confección podría. Cada par cortado de su patrón único — cintura alta, media o contemporánea — en los mejores estambres, franelas y algodones del mundo.",
+        excerpt: "La prenda m\u00E1s descuidada del guardarropa de un hombre \u2014 y la que arruina todo cuando est\u00E1 mal. Un pantal\u00F3n que tira del asiento, se amontona en la rodilla o se separa en la cintura socava hasta la mejor chaqueta encima. Felix traza cada par desde 14 medidas de la parte inferior del cuerpo tomadas de pie y sentado \u2014 porque un pantal\u00F3n que solo funciona en una posici\u00F3n no funciona en absoluto.",
 
-        constructionContent: `## Construcción de Pantalones: La Prenda Más Subestimada
+        constructionContent: `## Pantalones a Medida: La Base Que Todos Ignoran
 
-El pantalón es la base de la silueta de un hombre de la cintura hacia abajo, pero es la prenda más frecuentemente descuidada en un guardarropa. Un pantalón que no sienta bien socava hasta la mejor chaqueta. En Suarez e Hijos, trazamos cada pantalón desde un patrón único que considera la forma de su cadera, dimensión del muslo, curvatura del asiento y postura natural.
+Hay una verdad que la mayor\u00EDa de los sastres no le dir\u00E1n: el pantal\u00F3n importa m\u00E1s que la chaqueta. Una chaqueta hermosa sobre un pantal\u00F3n que no sienta bien parece un disfraz. Un pantal\u00F3n que sienta perfectamente bajo un sport coat simple parece un hombre que entiende la ropa.
 
-### El Patrón Individual
+El problema con cada pantal\u00F3n que ha usado de confecci\u00F3n es que fue trazado para un promedio estad\u00EDstico \u2014 una relaci\u00F3n fija entre cintura, cadera, muslo y entrepierna que no existe en ning\u00FAn cuerpo real. Un hombre con cintura de 86 cent\u00EDmetros podr\u00EDa tener muslos de ciclista o caderas de corredor, asiento plano o prominente, tiro largo o corto. Las tallas est\u00E1ndar comprometen en todo, y usted ha estado compensando \u2014 con un cintur\u00F3n apretando tela sobrante, con una ca\u00EDda que se acumula sobre sus zapatos, con un asiento que tira cuando se sienta. Felix traza cada pantal\u00F3n desde 14 medidas individuales tomadas de pie y sentado, porque un pantal\u00F3n que solo funciona en una posici\u00F3n falla en ambas.
+
+### El Patr\u00F3n Individual
 
 Tomamos 14 medidas de la parte inferior del cuerpo específicas para la construcción de pantalones: cintura, asiento, cadera, muslo, rodilla, pantorrilla, entrepierna, costura exterior, tiro (frontal y trasero), profundidad de entrepierna y ancho de postura. Estas medidas se toman mientras usted está de pie naturalmente y sentado, porque un pantalón debe funcionar en ambas posiciones.
 
@@ -968,11 +980,13 @@ Cintura alta con raya de satén en la costura exterior, pinza simple y pretina d
     garmentValue: "Shirts & Accessories",
     heroImage: "/images/hero-fine-dining.jpg",
     heroAlt: "Bespoke dress shirt in Sea Island cotton by Suarez e Hijos, custom shirt tailor New Jersey",
-    excerpt: "Cut-to-measure dress shirts in Sea Island cotton, Egyptian broadcloth, and Italian poplin. The foundation beneath every jacket — drafted from your unique pattern with collar, cuff, and placket built to your specifications.",
+    excerpt: "The garment that touches your skin for twelve hours a day, frames your face at the collar, and shows at every cuff and neckline. A collar that gaps, a sleeve that\u2019s too long, a body that bunches at the waist \u2014 these failures are invisible to you and obvious to everyone else. Felix drafts each shirt from 12 measurements, including neck circumference at three points, because the difference between a collar that sits flush and one that gaps is three millimeters.",
 
-    constructionContent: `## Shirt Construction: The Foundation Beneath Every Jacket
+    constructionContent: `## The Bespoke Shirt: Three Millimeters Between Right and Wrong
 
-A bespoke shirt is not a luxury — it is a necessity. The shirt is the garment that touches your skin for twelve or more hours a day, sits beneath every jacket, and frames your face at the collar. A poorly fitting shirt undermines the entire silhouette: collar gaps, bunching at the waist, sleeves that are too long or too short. At Suarez e Hijos, we draft each shirt from a unique body pattern that captures your neck circumference, shoulder slope, chest dimension, arm length, and wrist size.
+Most men have never worn a shirt that actually fits. They've worn shirts that approximate their size — a neck that's close enough, a sleeve that's roughly right, a body cut for a shape their torso doesn't have. The collar gaps when they look down. The cuffs disappear inside the jacket sleeve or extend a half-inch too far. The shirttail pulls out by noon because the body was cut for someone two inches shorter.
+
+A bespoke shirt eliminates every one of these compromises. Felix takes 12 upper-body measurements, including neck circumference at three points — base, midpoint, and collar height — because the shape of a neck is not a circle, and a single measurement cannot capture it. The collar interlining is matched to the collar style: a heavier fusible for a spread collar that must hold its points, a lighter one for a button-down that should roll naturally. The collar stand height is calibrated to your neck length and the lapel width of your jackets. These are three-millimeter decisions that separate a shirt you tolerate from one you never think about — because it disappears beneath your jacket exactly as it should.
 
 ### The Individual Pattern
 
@@ -1083,13 +1097,15 @@ Italian linen in white, sky, or natural. Relaxed collar, mother-of-pearl buttons
     translations: {
       es: {
         title: "Camisas a Medida",
-        excerpt: "Camisas de vestir cortadas a medida en algodón Sea Island, broadcloth egipcio y popelina italiana. La base debajo de cada chaqueta — trazadas desde su patrón único con cuello, puño y tapeta construidos a sus especificaciones.",
+        excerpt: "La prenda que toca su piel doce horas al d\u00EDa, enmarca su rostro en el cuello y se muestra en cada pu\u00F1o y escote. Un cuello que se separa, una manga demasiado larga, un cuerpo que se amontona en la cintura \u2014 estos fallos son invisibles para usted y obvios para todos los dem\u00E1s. Felix traza cada camisa desde 12 medidas, incluyendo circunferencia del cuello en tres puntos, porque la diferencia entre un cuello que se asienta al ras y uno que se separa son tres mil\u00EDmetros.",
 
-        constructionContent: `## Construcción de Camisas: La Base Debajo de Cada Chaqueta
+        constructionContent: `## La Camisa a Medida: Tres Mil\u00EDmetros Entre Lo Correcto y Lo Incorrecto
 
-Una camisa a medida no es un lujo — es una necesidad. La camisa es la prenda que toca su piel durante doce o más horas al día, se asienta debajo de cada chaqueta y enmarca su rostro en el cuello. Una camisa que no sienta bien socava toda la silueta. En Suarez e Hijos, trazamos cada camisa desde un patrón corporal único.
+La mayor\u00EDa de los hombres nunca han usado una camisa que realmente les quede. Han usado camisas que se aproximan a su talla \u2014 un cuello que m\u00E1s o menos funciona, una manga que m\u00E1s o menos est\u00E1 bien, un cuerpo cortado para una forma que su torso no tiene. El cuello se separa cuando miran hacia abajo. Los pu\u00F1os desaparecen dentro de la manga de la chaqueta o se extienden medio cent\u00EDmetro de m\u00E1s. El fald\u00F3n se sale para el mediod\u00EDa porque el cuerpo fue cortado para alguien cinco cent\u00EDmetros m\u00E1s bajo.
 
-### El Patrón Individual
+Una camisa a medida elimina cada uno de estos compromisos. Felix toma 12 medidas de la parte superior del cuerpo, incluyendo circunferencia del cuello en tres puntos \u2014 base, punto medio y altura de cuello \u2014 porque la forma de un cuello no es un c\u00EDrculo, y una sola medida no puede capturarlo. La entretela del cuello se iguala al estilo de cuello: una fusi\u00F3n m\u00E1s pesada para un spread que debe mantener sus puntas, una m\u00E1s ligera para un button-down que debe rodar naturalmente. La altura del cuello se calibra a la longitud de su cuello y el ancho de solapa de sus chaquetas. Estas son decisiones de tres mil\u00EDmetros que separan una camisa que tolera de una en la que nunca piensa \u2014 porque desaparece bajo su chaqueta exactamente como debe.
+
+### El Patr\u00F3n Individual
 
 Tomamos 12 medidas de la parte superior del cuerpo específicas para la construcción de camisas, incluyendo circunferencia del cuello en tres puntos, punto a punto del hombro, pecho, cintura, cadera, largo de brazo, circunferencia del bícep y tamaño de muñeca.
 
@@ -1204,11 +1220,13 @@ Lino italiano en blanco, celeste o natural. Cuello relajado, botones de nácar, 
     garmentValue: "Sport Coat & Trousers",
     heroImage: "/images/hero-fine-dining.jpg",
     heroAlt: "Bespoke sport coat in cashmere by Suarez e Hijos, casual tailoring New Jersey",
-    excerpt: "Sport coats, blazers, and unstructured jackets for the days between suits. Spalla Camicia shoulders, deconstructed chest, and the world's finest tweeds, cashmeres, and hopsacks.",
+    excerpt: "The jacket you reach for when a suit says too much and shirtsleeves say too little. Spalla Camicia shoulders with zero padding. Deconstructed chest that drapes like a cardigan and photographs like a blazer. Cashmere, tweed, hopsack, linen \u2014 each built on the same 28-measurement pattern used for your suits, then engineered to feel like you forgot you were wearing it.",
 
-    constructionContent: `## Casual Tailoring: The Art of Structured Relaxation
+    constructionContent: `## Casual Tailoring: The Hardest Thing to Get Right
 
-The sport coat occupies a unique position in a gentleman's wardrobe. It must look intentional without looking formal. It must have structure without stiffness. It must transition from a morning meeting to a weekend lunch without changing character. At Suarez e Hijos, we approach casual tailoring with the same precision as suiting, but with construction techniques designed to produce a softer, more relaxed silhouette.
+A suit is forgiving. Its structure carries the cloth. Its formality sets the expectation. A sport coat has none of these advantages. It must look intentional without looking formal. It must have enough structure to hold its shape on a hanger and enough softness to feel like nothing on your shoulders. It must transition from a morning client meeting to an evening restaurant without changing — or revealing that it was built for either one.
+
+This is why casual tailoring is, quietly, the most demanding work we do. The margin between a sport coat that looks effortless and one that looks like an orphaned suit jacket is construction, not fabric. Felix builds each sport coat along a spectrum: from full-canvas structure for heavier tweeds and flannels to fully deconstructed — no canvas, no padding, no lining — for cashmere and lightweight hopsack. Most clients land in the middle: a soft shoulder with just enough canvas to hold the lapel roll, and nothing else. The Spalla Camicia shoulder — that gathered, unpadded sleeve head borrowed from Neapolitan tailoring — is our most requested treatment. It follows the body's natural contour instead of imposing an artificial shape. The result is a jacket that looks like you've been wearing it for years, even on the first day.
 
 ### Deconstructed and Semi-Constructed Options
 
@@ -1322,11 +1340,13 @@ Six-by-two in navy or dark green flannel. A bolder statement than the single-bre
     translations: {
       es: {
         title: "Sastrería Casual",
-        excerpt: "Sport coats, blazers y chaquetas desestructuradas para los días entre trajes. Hombros Spalla Camicia, pecho deconstruido, y los mejores tweeds, cachemiras y hopsacks del mundo.",
+        excerpt: "La chaqueta por la que extiende la mano cuando un traje dice demasiado y las mangas de camisa dicen muy poco. Hombros Spalla Camicia sin un gramo de relleno. Pecho deconstruido que cae como un cardigan y fotograf\u00EDa como un blazer. Cachemira, tweed, hopsack, lino \u2014 cada uno construido sobre el mismo patr\u00F3n de 28 medidas usado para sus trajes, luego dise\u00F1ado para sentirse como si olvid\u00F3 que lo lleva puesto.",
 
-        constructionContent: `## Sastrería Casual: El Arte de la Relajación Estructurada
+        constructionContent: `## Sastrer\u00EDa Casual: Lo M\u00E1s Dif\u00EDcil de Lograr
 
-El sport coat ocupa una posición única en el guardarropa de un caballero. Debe verse intencional sin verse formal. Debe tener estructura sin rigidez. En Suarez e Hijos, abordamos la sastrería casual con la misma precisión que los trajes, pero con técnicas de construcción diseñadas para producir una silueta más suave y relajada.
+Un traje es indulgente. Su estructura sostiene la tela. Su formalidad establece la expectativa. Un sport coat no tiene ninguna de estas ventajas. Debe verse intencional sin verse formal. Debe tener suficiente estructura para mantener su forma en un perchero y suficiente suavidad para no sentirse en sus hombros. Debe transicionar de una reuni\u00F3n con clientes por la ma\u00F1ana a un restaurante por la noche sin cambiar \u2014 o revelar que fue construido para uno de los dos.
+
+Por eso la sastrer\u00EDa casual es, silenciosamente, el trabajo m\u00E1s exigente que hacemos. El margen entre un sport coat que se ve sin esfuerzo y uno que parece una chaqueta de traje hu\u00E9rfana es construcci\u00F3n, no tela. Felix construye cada sport coat a lo largo de un espectro: desde estructura full-canvas para tweeds y franelas pesados hasta completamente deconstruido \u2014 sin entretela, sin relleno, sin forro \u2014 para cachemira y hopsack liviano. La mayor\u00EDa de los clientes aterrizan en el medio: un hombro suave con apenas suficiente entretela para mantener el rollo de la solapa, y nada m\u00E1s. El hombro Spalla Camicia \u2014 esa cabeza de manga recogida y sin relleno tomada de la sastrer\u00EDa napolitana \u2014 es nuestro tratamiento m\u00E1s solicitado. Sigue el contorno natural del cuerpo en vez de imponer una forma artificial. El resultado es una chaqueta que parece que la ha usado durante a\u00F1os, incluso el primer d\u00EDa.
 
 ### Opciones Deconstruidas y Semi-Construidas
 
