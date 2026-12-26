@@ -165,18 +165,18 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "Why does Suarez operate by private appointment rather than e-commerce?",
+          name: "Why does Suarez e Hijos only work by private appointment?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "True bespoke tailoring requires reading shoulder pitch, posture, and natural movement in person to draft a one-of-one paper pattern.",
+            text: "Bespoke tailoring begins with reading your posture — shoulder pitch, chest prominence, hip tilt. Felix Suarez takes 28 distinct measurements in person, then drafts a paper pattern by hand that exists for one body: yours. We come to your office, residence, or private club in New York, New Jersey, Palm Beach, Chicago, Dallas, or Beverly Hills.",
           },
         },
         {
           "@type": "Question",
-          name: "Which US cities do you visit for private fittings?",
+          name: "Which US cities does Suarez e Hijos visit for private fittings?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Private office, country club, residence, and suite fittings across New York, New Jersey, Palm Beach, Chicago, Dallas, and Beverly Hills.",
+            text: "Felix Suarez meets clients weekly across northern New Jersey and Manhattan, and seasonally in Palm Beach, Chicago, Dallas, and Beverly Hills through private trunk shows. Every fitting is private, at your office, club, or residence.",
           },
         },
         {
@@ -184,7 +184,15 @@ const jsonLd = {
           name: "How long does a full bespoke commission take?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "From first measurement to final delivery, expect approximately seven weeks including two in-person fittings.",
+            text: "Seven weeks from first measurement to final delivery. The process includes three private touchpoints: consultation and 28 posture measurements in week one, basted canvas fitting in week four, and final fitting and delivery in week seven.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the difference between bespoke and made-to-measure?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "A bespoke suit starts from a blank sheet of paper — a unique pattern drafted by hand from 28 posture measurements. Made-to-measure adjusts a pre-existing factory block pattern using basic measurements. Bespoke uses floating horsehair canvas hand-basted to cloth; most made-to-measure uses fused interlining. Suarez e Hijos builds only bespoke.",
           },
         },
       ],

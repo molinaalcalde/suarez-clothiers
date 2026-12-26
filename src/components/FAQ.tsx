@@ -14,7 +14,7 @@ export default function FAQ() {
           <a href="mailto:concierge@suarezclothiers.com" className="font-body text-[10px] sm:text-[11px] leading-[14px] tracking-[2px] font-semibold text-huntsman-obsidian uppercase underline underline-offset-4 hover:text-huntsman-oxblood w-fit">concierge@suarezclothiers.com</a>
         </div>
         <div className="lg:col-span-8 border-t border-huntsman-stone">
-          {[0, 1, 2, 3, 4].map((i) => (
+          {[0, 1, 2, 3, 4, 5].map((i) => (
             <details key={i} className="group border-b border-huntsman-stone py-5 sm:py-6" open={i === 0}>
               <summary className="flex items-center justify-between cursor-pointer list-none gap-4">
                 <span className="font-body text-[14px] sm:text-base leading-6 font-medium text-huntsman-obsidian">{t(`faq.${i}.q`)}</span>
